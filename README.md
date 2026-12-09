@@ -57,8 +57,10 @@
 
   [![Alibaba Cloud ACP](https://img.shields.io/badge/Alibaba_Cloud_ACP-Large_Model_Engineer-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white)](https://www.alibabacloud.com/)
   [![MFA Digital Arts](https://img.shields.io/badge/MFA-Digital_Arts_BGSU-6366F1?style=for-the-badge&logo=artstation&logoColor=white)](https://www.bgsu.edu/)
-  [![Upstream PR merged](https://img.shields.io/badge/oh--my--pi-PR_%2322140_merged-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/can1357/oh-my-pi/pull/22140)
-  [![Location](https://img.shields.io/badge/Location-Shanghai_•_Suzhou_•_Indonesia-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)](https://maps.google.com)
+  ![Location](https://img.shields.io/badge/Location-Shanghai_•_Suzhou_•_Indonesia-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)
+  [![X](https://img.shields.io/badge/X-@yhn0535-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yhn0535)
+
+  <p align="center"><b>English</b> | <a href="https://github.com/Golden0Voyager/Golden0Voyager/blob/main/README.zh.md">简体中文</a></p>
 
   <p align="center" style="margin-top: 15px;">
     <a href="https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME.md">
@@ -105,7 +107,7 @@ Applying **curatorial thinking** to agent architecture:
 
 | Pillar | What | Evidence |
 |---|---|---|
-| 📈 **A-Share Quant Stack** | A-share data pipeline → multi-agent debate → strategic cockpit, six cooperating repos | `quant-pipeline` alone is past **PR #340**; `quant-agents` carries 5,225 catalogued tests |
+| 📈 **A-Share Quant Stack** | A-share data pipeline → multi-agent debate → strategic cockpit, six cooperating repos | `quant-pipeline` alone is past **PR #344**; `quant-agents` carries 5,225 catalogued tests |
 | 🤖 **The `auto_*` lab (22 projects)** | Self-built automations in three layers — office-efficiency mini-apps, news/data pipelines, media generation — coordinated by [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) as an MCP aggregation switchboard | PDF/HTML engines, translation service, teleprompter, news radar, an F1 MCP server… |
 | 🔌 **Custom MCP servers** | Single-purpose, high-density tools instead of trimmed-down general APIs | [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) replaces 80+ Garmin tools with 10; [`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) is my most-starred repo (15★) |
 | 📚 **Reading & health loops** | Tools that close the loop between AI and daily life | EPUB→audiobook & translation, PDF→Obsidian knowledge graph, glucose tracking, marathon coaching |
