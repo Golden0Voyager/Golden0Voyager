@@ -33,12 +33,7 @@
     }
   ],
   "url": "https://github.com/Golden0Voyager",
-  "homeLocation": [
-    { "@type": "Place", "name": "Shanghai, China" },
-    { "@type": "Place", "name": "Suzhou, China" },
-    { "@type": "Place", "name": "Jakarta, Indonesia" },
-    { "@type": "Place", "name": "Bali, Indonesia" }
-  ],
+  "homeLocation": { "@type": "Place", "name": "Shanghai, China" },
   "sameAs": [
     "https://x.com/yhn0535",
     "https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME.md",
@@ -54,7 +49,7 @@
 
   [![Alibaba Cloud ACP](https://img.shields.io/badge/Alibaba_Cloud_ACP-Large_Model_Engineer-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white)](https://www.alibabacloud.com/)
   [![MFA Digital Arts](https://img.shields.io/badge/MFA-Digital_Arts_BGSU-6366F1?style=for-the-badge&logo=artstation&logoColor=white)](https://www.bgsu.edu/)
-  ![Location](https://img.shields.io/badge/Location-Shanghai_•_Suzhou_•_Indonesia-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)
+  ![Location](https://img.shields.io/badge/Location-Shanghai-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)
   [![X](https://img.shields.io/badge/X-@yhn0535-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yhn0535)
 
   <p align="center"><a href="https://github.com/Golden0Voyager/Golden0Voyager/blob/main/README.md">English</a> | <b>简体中文</b></p>
@@ -74,9 +69,9 @@
   </p>
 
   <p align="center" style="font-size: 1.1em; max-width: 820px; color: #4B5563; line-height: 1.6;">
-    <strong>我策展展览，然后工程化运行展览的智能体。</strong>
-    从展览总监、数字艺术 MFA 转身的 AI Agent 架构师，现构建生产级智能体系统：
-    A 股量化平台、22 个项目的自动化实验室与定制 MCP 服务器——全部 PR 驱动、在严格 CI 门禁之后开发。
+    <strong>过去十年里我大部分时间在做展览和互动装置，现在在做智能体系统：</strong>
+    一个 A 股量化平台、22 个项目的自动化实验室、一组定制 MCP 服务器——
+    全部在公开仓库里一个 PR 一个 PR 地开发，每个项目都带 CI 覆盖率门禁。
   </p>
 
   <p align="center">
@@ -88,14 +83,14 @@
   ---
 </div>
 
-## 🌌 跨界：艺术 × AI
+## 🌌 从展览到智能体
 
-把**策展思维**应用到智能体架构：
+展览工作里养成的几个习惯，直接用在了智能体开发上：
 
-- **工作流拓扑即空间动线**——多智能体路由与分支判定按展场平面动线设计，消除冗余循环。
-- **多智能体辩论即并置对话**——交易员与风控师并置，产出单独任何一方都达不到的决策。
-- **上下文窗口即展墙空间**——有限 Token 视为展陈的物理限额；定制的轻量 MCP 服务器与高密度 RAG 索引在使用前先降噪。
-- **人机交互即策展转译**——把模型内部机制转译为近乎无形的交互，如 [smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader) 中"高亮取词即翻译"的无感流程。
+- 规划观众在展场里的路线，和规划 Agent 之间如何交接任务很像——路径要画清楚，不要有死胡同，也不要让人白跑回头路。
+- 把两件不相干的作品并排放在一起，让它们"对话"，和量化栈里让分析师、交易员、风控先吵一架再做决定，是同一个套路。
+- 展墙空间有限，上下文窗口的 Token 也有限。我的 MCP 服务器刻意做得很小：只返回被问到的数据，不把整个 API 倒进上下文。
+- 博物馆里好用的互动，观众往往感觉不到它在工作。[smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader) 也是这样——翻译和对话藏在文本高亮之后，不用开侧边栏。
 
 ---
 
@@ -105,8 +100,8 @@
 |---|---|---|
 | 📈 **A-Share Quant Stack** | A 股数据管线 → 多智能体辩论 → 战略指挥舱，六仓协同 | `quant-pipeline` 单仓已超 **PR #344**；`quant-agents` 有 5,225 个目录测试 |
 | 🤖 **`auto_*` 实验室（22 个项目）** | 三层自研自动化——办公效率小应用、资讯/数据管线、媒体生成——由 [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) 作为 MCP 聚合开关板统一协调 | PDF/HTML 引擎、翻译服务、提词器、新闻雷达、一个 F1 MCP 服务器… |
-| 🔌 **定制 MCP 服务器** | 单一职责、高密度工具，而非裁剪版通用 API | [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) 把 80+ 个佳明工具压成 10 个；[`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) 是我 star 最高的仓库（15★） |
-| 📚 **阅读与健康闭环** | 让 AI 与日常生活闭环的工具 | EPUB→有声书与翻译、PDF→Obsidian 知识图谱、血糖记录、马拉松教练 |
+| 🔌 **定制 MCP 服务器** | 每个只做一件事的小型 MCP 服务器，不去包整个 API | [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) 把 80+ 个佳明工具压成 10 个；[`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) 是我 star 最高的仓库（15★） |
+| 📚 **阅读与健康工具** | 我给自己的阅读、训练和健康记录做的工具 | EPUB→有声书与翻译、PDF→Obsidian 知识图谱、血糖记录、马拉松教练 |
 
 **Python 舰队统一工程基线：** `uv` · `ruff` · `mypy` · `pytest --cov`，各项目覆盖率门禁
 （多为 ≥85%，最高 95%）· PR + worktree 工作流，一文件一 commit。
@@ -131,7 +126,7 @@
 
 ### 🔌 MCP 与智能体工具
 
-- [**garmin-mcp-lite**](https://github.com/Golden0Voyager/garmin-mcp-lite)——轻量佳明遥测 MCP：80+ 冗余 API 工具压缩为 10 个高密度上下文工具（413 个测试，95% 覆盖率门禁）。
+- [**garmin-mcp-lite**](https://github.com/Golden0Voyager/garmin-mcp-lite)——佳明遥测 MCP：官方 API 的 80+ 个工具收成 10 个，只返回需要的字段（413 个测试，95% 覆盖率门禁）。
 - [**kimi-code-usage**](https://github.com/Golden0Voyager/kimi-code-usage)——Kimi Coding Plan 额度追踪：CLI + MCP 服务器 + VS Code 扩展。（15★——我 star 最高的公开仓库。）
 - [**sugar-bee**](https://github.com/Golden0Voyager/sugar-bee)——家庭健康记录（血糖/血压/体重/用药），只读 MCP 查询服务器；3,149 个目录测试、95% 门禁。
 - [**auto-f1**](https://github.com/Golden0Voyager/auto-f1)——F1 MCP 服务器（`auto_*` 家族）：OpenF1 实时遥测 + FastF1 历史分析，12+ 工具（积分榜、轮胎策略、比赛控制、车队无线电），附结构化赛事报告。
@@ -176,16 +171,13 @@
 
 - [**smoothie-reader**](https://github.com/Golden0Voyager/smoothie-reader)——EPUB/PDF 阅读器：即时翻译、Edge-TTS、AI 对话藏在无感高亮交互之后。
 - [**knowledge-base**](https://github.com/Golden0Voyager/knowledge-base)——PDF 丢进去，Obsidian 双向知识图谱 + `bge-m3`/Chroma 索引长出来。
-- [**caixin-downloader**](https://github.com/Golden0Voyager/caixin-downloader)——把订阅的《财新周刊》打包成排版精良的离线 EPUB。
-- [**auto-training**](https://github.com/Golden0Voyager/auto-training)——马拉松教练（能力评估 → 周期化课表 → 逐课选鞋 → 磨损推演），由上方的佳明与营养 MCP 遥测喂养：量化自我的闭环。
+- [**caixin-downloader**](https://github.com/Golden0Voyager/caixin-downloader)——把订阅的《财新周刊》做成保留原版式的离线 EPUB。
+- [**auto-training**](https://github.com/Golden0Voyager/auto-training)——马拉松教练（能力评估 → 周期化课表 → 逐课选鞋 → 磨损推演），由上方的佳明与营养 MCP 遥测数据喂养，是我自己的量化记录闭环。
 
 ### 🧑‍💻 智能体 Harness，成文沉淀
 
-我维护一个私有文档中心（约 140 篇笔记）：
-**Claude Code、OpenCode、Oh My Pi (OMP)、Hermes、Kimi Code、MiMo Code、OpenClaw、Pi**
-的圣经与参考、Anthropic 插件/MCP 生态 8 篇拆解、15+ 模型厂商的 24 篇 API/价格报告，
-以及一套 judgment-first 的自主迭代方法论。
-共同教训已写进每个仓库：**harness 是策展框架——模型是艺术品，框架决定什么能装得下。**
+我维护一个私有笔记库（约 140 个文件）：**Claude Code、OpenCode、Oh My Pi (OMP)、Hermes、Kimi Code、MiMo Code、OpenClaw、Pi** 的参考文档、Anthropic 插件/MCP 生态 8 篇拆解、15+ 模型厂商的 24 篇 API/价格报告，以及一套 judgment-first 的自主迭代提示词写法。
+用下来的一条实用经验：上下文放小、指令写明确，大多数模型表现都会好不少。
 
 ---
 
@@ -195,7 +187,7 @@
   <summary><strong>🌌 《未知》——尹秀珍，知美术馆（策展人 & 执行馆长）</strong></summary>
   <ul>
     <li>三层楼交互装置：实时全球新闻 API + 观众面部情绪映射到 AI 视觉生成器，输出在 4 米 LED 环上。</li>
-    <li>每日情绪聚合触发高精度 3D 打印天体模型——把转瞬的观众情绪变成永久藏品。</li>
+    <li>每天汇总的观众情绪会被打成一个小的 3D 天体模型，观众可以带走，作为当天的留念。</li>
   </ul>
 </details>
 
@@ -238,7 +230,7 @@
 
 * 💬 **GitHub**：[@Golden0Voyager](https://github.com/Golden0Voyager)——欢迎 PR；量化系统与 `auto_*` 实验室最活跃
 * 🐦 **X / Twitter**：[@yhn0535](https://x.com/yhn0535)
-* 🗺️ **常驻**：上海 / 苏州（中国）与雅加达 / 巴厘岛（印度尼西亚）之间——接受远程、混合或驻场合作
+* 🗺️ **常驻**：上海（中国）——接受远程、混合或驻场合作
 * 📄 **完整简历**：[English](https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME.md) · [中文版](https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME_ZH.md)
 
 ---
