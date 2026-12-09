@@ -55,7 +55,7 @@ A cross-disciplinary **AI Agent Architect & Applied Research Engineer** with a u
 ## 📂 Selected Projects
 
 ### 📈 A-Share Quant Stack (6 cooperating repos, 2026)
-*   **System:** [`quant-pipeline`](https://github.com/Golden0Voyager/quant-pipeline) (AkShare ingestion, resumable backfills, daemon + terminal cockpit; past PR #340) → [`quant-data`](https://github.com/Golden0Voyager/quant-data) (shared hub: 7.2M+ daily bars, 22+ core tables) → [`quant-hunter`](https://github.com/Golden0Voyager/quant-hunter) (full-market screening) → [`quant-agents`](https://github.com/Golden0Voyager/quant-agents) (LangGraph multi-agent debate) → [`quant-dashboard`](https://github.com/Golden0Voyager/quant-dashboard) (strategic cockpit) + [`quant-lab`](https://github.com/Golden0Voyager/quant-lab) (news sentiment).
+*   **System:** [`quant-pipeline`](https://github.com/Golden0Voyager/quant-pipeline) (AkShare ingestion, resumable backfills, daemon + terminal cockpit; past PR #344) → [`quant-data`](https://github.com/Golden0Voyager/quant-data) (shared hub: 7.2M+ daily bars, 22+ core tables) → [`quant-hunter`](https://github.com/Golden0Voyager/quant-hunter) (full-market screening) → [`quant-agents`](https://github.com/Golden0Voyager/quant-agents) (LangGraph multi-agent debate) → [`quant-dashboard`](https://github.com/Golden0Voyager/quant-dashboard) (strategic cockpit) + [`quant-lab`](https://github.com/Golden0Voyager/quant-lab) (news sentiment).
 *   **Engineering:** Container-repo monorepo discipline: independent git repos under one workspace standard, isolated worktrees, shared SQLite hub treated as a production asset (temp-DB experiments, backup-before-write), deterministic JSON schemas for agent outputs.
 
 ### 🤖 Upstream Contribution — oh-my-pi PR #22140 (merged Dec 2026)
