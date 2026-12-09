@@ -105,7 +105,7 @@ Applying **curatorial thinking** to agent architecture:
 
 | Pillar | What | Evidence |
 |---|---|---|
-| 📈 **SmartMoney quant system** | A-share data pipeline → multi-agent debate → strategic cockpit, six cooperating repos | `quant-pipeline` alone is past **PR #340**; `quant-agents` carries 5,225 catalogued tests |
+| 📈 **A-Share Quant Stack** | A-share data pipeline → multi-agent debate → strategic cockpit, six cooperating repos | `quant-pipeline` alone is past **PR #340**; `quant-agents` carries 5,225 catalogued tests |
 | 🤖 **The `auto_*` lab (22 projects)** | One automation for nearly every recurring task, centrally coordinated by [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) | audiobook, curation, F1, fractal art, news radar, PDF/HTML engines, video clipping, a Swift teleprompter… |
 | 🔌 **Custom MCP servers** | Single-purpose, high-density tools instead of trimmed-down general APIs | [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) replaces 80+ Garmin tools with 10; [`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) is my most-starred repo (15★) |
 | 📚 **Reading & health loops** | Tools that close the loop between AI and daily life | EPUB→audiobook & translation, PDF→Obsidian knowledge graph, glucose tracking, marathon coaching |
@@ -117,7 +117,7 @@ per-project coverage gates (mostly ≥85%, up to 95%) · PR + worktree workflow,
 
 ## 🧪 Featured Work
 
-### 📈 SmartMoney — A-Share Quant Platform (6 repos)
+### 📈 A-Share Quant Stack (6 repos)
 
 - [**quant-pipeline**](https://github.com/Golden0Voyager/quant-pipeline) — AkShare ingestion with resumable backfills, daemon mode, and a terminal cockpit; production fixes still landing weekly (CFTC/腾讯云 deployment, pacing guards).
 - [**quant-data**](https://github.com/Golden0Voyager/quant-data) — Shared data hub: 7.2M+ daily bars and 22+ core tables behind the whole system.
