@@ -117,7 +117,7 @@
 
 ### 📈 A-Share Quant Stack（6 个仓库）
 
-- [**quant-pipeline**](https://github.com/Golden0Voyager/quant-pipeline)——AkShare 数据摄入（断点续传、守护模式、终端指挥舱）；生产修复仍在weekly合入（CFTC/腾讯云部署、限流守卫）。
+- [**quant-pipeline**](https://github.com/Golden0Voyager/quant-pipeline)——AkShare 数据摄入（断点续传、守护模式、终端指挥舱）；生产修复仍在每周合入（CFTC/腾讯云部署、限流守卫）。
 - [**quant-data**](https://github.com/Golden0Voyager/quant-data)——共享数据中台：720 万+ 行日线、22+ 张核心表支撑整个系统。
 - [**quant-hunter**](https://github.com/Golden0Voyager/quant-hunter)——全市场选股：技术形态、基本面、资金流、筹码分布 + LLM 分析。
 - [**quant-agents**](https://github.com/Golden0Voyager/quant-agents)——LangGraph 多智能体辩论（分析师/交易员/风控/组合管理），为 A 股产出确定性、Schema 约束的决策。
