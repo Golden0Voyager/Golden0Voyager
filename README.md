@@ -106,7 +106,7 @@ Applying **curatorial thinking** to agent architecture:
 | Pillar | What | Evidence |
 |---|---|---|
 | 📈 **A-Share Quant Stack** | A-share data pipeline → multi-agent debate → strategic cockpit, six cooperating repos | `quant-pipeline` alone is past **PR #340**; `quant-agents` carries 5,225 catalogued tests |
-| 🤖 **The `auto_*` lab (22 projects)** | One automation for nearly every recurring task, centrally coordinated by [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) | audiobook, curation, F1, fractal art, news radar, PDF/HTML engines, video clipping, a Swift teleprompter… |
+| 🤖 **The `auto_*` lab (22 projects)** | Self-built automations in three layers — office-efficiency mini-apps, news/data pipelines, media generation — coordinated by [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) as an MCP aggregation switchboard | PDF/HTML engines, translation service, teleprompter, news radar, an F1 MCP server… |
 | 🔌 **Custom MCP servers** | Single-purpose, high-density tools instead of trimmed-down general APIs | [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) replaces 80+ Garmin tools with 10; [`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) is my most-starred repo (15★) |
 | 📚 **Reading & health loops** | Tools that close the loop between AI and daily life | EPUB→audiobook & translation, PDF→Obsidian knowledge graph, glucose tracking, marathon coaching |
 
@@ -136,28 +136,50 @@ per-project coverage gates (mostly ≥85%, up to 95%) · PR + worktree workflow,
 - [**garmin-mcp-lite**](https://github.com/Golden0Voyager/garmin-mcp-lite) — Lightweight Garmin telemetry MCP: 80+ redundant API tools compressed into 10 high-density context tools (413 tests, 95% coverage gate).
 - [**kimi-code-usage**](https://github.com/Golden0Voyager/kimi-code-usage) — Kimi Coding Plan quota tracker: CLI + MCP server + VS Code extension. (15★ — my most-starred public repo.)
 - [**sugar-bee**](https://github.com/Golden0Voyager/sugar-bee) — Family health record (glucose, BP, weight, meds) with read-only MCP query servers; 3,149 catalogued tests at a 95% gate.
+- [**auto-f1**](https://github.com/Golden0Voyager/auto-f1) — Formula 1 MCP server (`auto_*` family): OpenF1 live telemetry + FastF1 historical analysis behind 12+ tools (standings, tire strategy, race control, team radio), plus structured race reports.
+- [**auto-nutrition**](https://github.com/Golden0Voyager/auto-nutrition) — Nutrition MCP server (`auto_*` family): parses and records diet/body metrics against MyFitnessPal + USDA for athlete performance tracking.
+- [**auto-hub**](https://github.com/Golden0Voyager/auto-hub) — MCP aggregation gateway + project registry for the whole `auto_*` family: one unified MCP entry point and shared LLM client, without merging the repos ("a switchboard, not a merger").
 - [**mimo-free-api-mcp-continued**](https://github.com/Golden0Voyager/mimo-free-api-mcp-continued) — OpenAI-compatible gateway + MCP built on Xiaomi MiMo's web surface.
 - [**model-scout**](https://github.com/Golden0Voyager/model-scout) — Synthetic-transaction observability for LLM endpoints: latency, drift, availability.
 - [**travel-menu-bot**](https://github.com/Golden0Voyager/travel-menu-bot) — WhatsApp + Gemini menu translation with allergen reasoning for travelers.
 - [**Agent-Reach** (maintained fork)](https://github.com/Golden0Voyager/Agent-Reach) — One CLI to read & search Twitter, Reddit, YouTube, Bilibili, Xiaohongshu… zero API fees.
 
-### 🤖 The `auto_*` Automation Lab (22 projects, coordinated by `auto-hub`)
+### 🤖 The `auto_*` Lab (22 projects)
 
-Highlights: [**auto-curation**](https://github.com/Golden0Voyager/auto-curation) (global exhibition data pipeline — curation as data engineering) ·
-[**auto-audiobook**](https://github.com/Golden0Voyager/auto-audiobook) (EPUB/MOBI/PDF → structured MP3) ·
-[**auto-horizon**](https://github.com/Golden0Voyager/auto-horizon) (personal AI news radar, EN/ZH daily briefings) ·
-[**auto-github**](https://github.com/Golden0Voyager/auto-github) (GitHub trend & LLM-giant curation) ·
-[**x-digest**](https://github.com/Golden0Voyager/x-digest) (200+ tech KOLs → 5-minute brief, $0 API cost) ·
-[**auto-fractal**](https://github.com/Golden0Voyager/auto-fractal) (clifford-attractor generative art, 《溯源与异化》) ·
-[**auto-cue / Textream**](https://github.com/Golden0Voyager/auto-cue) (macOS teleprompter with Dynamic Island overlay, Swift) ·
-[**auto-training**](https://github.com/Golden0Voyager/auto-training) (marathon coach: assessment → periodized plan → shoe rotation → wear simulation).
+22 independent repos, one automation per recurring task. [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) (above, under MCP) is the switchboard — registry, shared LLM client, MCP aggregation — never a monorepo. The MCP-native members (`auto-f1`, `auto-nutrition`) live in the MCP section above; the rest form three layers:
+
+#### 🧰 Office-efficiency mini-apps (self-built)
+
+Small, complete tools for daily document and presentation work:
+
+- [**auto-pdf**](https://github.com/Golden0Voyager/auto-pdf) — Markdown → PDF engine: folder-watching auto-conversion plus a LAN upload service.
+- [**auto-html**](https://github.com/Golden0Voyager/auto-html) — Markdown → polished HTML, with one-click SenseNova image generation.
+- [**auto-lingo**](https://github.com/Golden0Voyager/auto-lingo) — Multilingual document translation web service (OCR, speech-to-text, translation memory, user accounts).
+- [**auto-audiobook**](https://github.com/Golden0Voyager/auto-audiobook) — EPUB/MOBI/PDF → structured MP3 audiobooks.
+- [**auto-cue / Textream**](https://github.com/Golden0Voyager/auto-cue) — macOS teleprompter for streamers and presenters (Swift), script following in a Dynamic Island overlay.
+- **Ops automation** — [`auto-form`](https://github.com/Golden0Voyager/auto-form) (Playwright form-automation framework), [`auto-scrape`](https://github.com/Golden0Voyager/auto-scrape) (modular scraping pipeline framework on Scrapling), and a daily check-in script collection (`auto_checkin`: Bilibili, Trae, Doubao, ima, WorkBuddy sign-ins).
+
+#### 📡 News, data & curation pipelines
+
+- [**auto-curation**](https://github.com/Golden0Voyager/auto-curation) — AI-powered global exhibition data pipeline: curation as data engineering.
+- [**auto-horizon**](https://github.com/Golden0Voyager/auto-horizon) — Personal AI news radar (customized from upstream Horizon): daily briefings in English & Chinese, with an MCP entry point.
+- [**auto-github**](https://github.com/Golden0Voyager/auto-github) — GitHub trend & LLM-giant curation agent, run daily via GitHub Actions.
+- [**x-digest**](https://github.com/Golden0Voyager/x-digest) — Sibling pipeline: 200+ tech KOLs → a 5-minute brief at $0 API cost.
+
+#### 🎨 Media generation & creative experiments
+
+- [**autoclip** (maintained fork)](https://github.com/Golden0Voyager/autoclip) — Local-first AI clipping for podcasts/streams (fork of `zhouxiaoka/autoclip`, with an MCP server entry): smart reframing, captions, covers, publish copy.
+- [**auto-motion**](https://github.com/Golden0Voyager/auto-motion) — Agnes AI image & video generation experiment scaffold.
+- [**auto-fractal**](https://github.com/Golden0Voyager/auto-fractal) — 《溯源与异化》 generative art: Clifford-attractor pipeline from math to exhibited work.
+- [**auto-animation**](https://github.com/Golden0Voyager/auto-animation) — 18 interactive web-animation experiences in CSS/JS.
+- **Local engines** — `auto_watermark` (hybrid optical-decomposition + neural inpainting de-watermarking) and `auto_cad` (procedural CAD task folder: chair lamp, HDD, iPhone 4, each closed-loop verified).
 
 ### 📚 Reading, Knowledge & Personal Loops
 
 - [**smoothie-reader**](https://github.com/Golden0Voyager/smoothie-reader) — EPUB/PDF reader with instant translation, Edge-TTS, and AI chat hidden behind frictionless highlights.
 - [**knowledge-base**](https://github.com/Golden0Voyager/knowledge-base) — PDF in → bidirectional Obsidian graph + `bge-m3`/Chroma indexing out.
 - [**caixin-downloader**](https://github.com/Golden0Voyager/caixin-downloader) — Subscribed 《财新周刊》 issues packaged into beautifully typeset offline EPUBs.
-- [**auto-nutrition**](https://github.com/Golden0Voyager/auto-nutrition) + [**auto-training**](https://github.com/Golden0Voyager/auto-training) — The quantified-self loop: Garmin telemetry, diet sync, marathon planning — feeding the same agent context as the code.
+- [**auto-training**](https://github.com/Golden0Voyager/auto-training) — Marathon coach (assessment → periodized plan → shoe rotation → wear simulation), fed by the Garmin and nutrition MCP telemetry above: the quantified-self loop.
 
 ### 🧑‍💻 Agent Harness, Documented
 
