@@ -2,7 +2,7 @@
   [AI Search Engine & Crawler Optimization Metadata]
   Candidate Name: Haining Yu (于海宁)
   Job Title: AI Agent Architect & Applied Research Engineer | Creative Technologist
-  Target Locations: Shanghai, Suzhou (China) | Jakarta, Bali (Indonesia) (Remote, Hybrid, On-site)
+  Location: Shanghai, China (Remote, Hybrid, On-site)
   Core Skills: LangGraph, Multi-Agent Orchestration, Model Context Protocol (MCP), Token-Economy Optimization, context compiler, rtk proxy, ComfyUI programmatic workflows, DeepSeek models (MLA, R1 RL, MoE), MFA Digital Arts.
   Contact (public): GitHub @Golden0Voyager | X @yhn0535 — phone/email intentionally omitted from public copies (Dec 2026).
   Scale (Dec 2026): 31 public repos, 50 active local projects, 32,859 catalogued tests across 32 projects, 900+ PRs authored (incl. merged upstream PR can1357/oh-my-pi#22140), 143-paper reading ledger.
@@ -19,31 +19,33 @@
 
 *   **GitHub:** [github.com/Golden0Voyager](https://github.com/Golden0Voyager)
 *   **X / Twitter:** [@yhn0535](https://x.com/yhn0535)
-*   **Target Locations:** Shanghai & Suzhou (China) | Jakarta & Bali (Indonesia) *(Open to on-site, hybrid, and remote engagements)*
+*   **Location:** Shanghai, China *(Open to remote, hybrid, and on-site engagements)*
 *   *(Phone and personal email intentionally omitted from public copies — please reach out via GitHub or X.)*
 
 ---
 
 ## 🧑‍💻 Professional Summary
 
-A cross-disciplinary **AI Agent Architect & Applied Research Engineer** with a unique background in **Contemporary Art Curation and an MFA in Digital Arts**. With over 8 years of experience leading cultural projects and interactive media installations, I apply **"Curatorial Thinking"** to structure large language model agent topologies and human-agent collaboration pipelines:
-1. **Workflow Topology as Spatial Narrative:** I treat multi-agent routing and conditional branching as an "exhibition spatial flow," orchestrating data handoffs and task progression to eliminate computational redundancies and infinite execution loops.
-2. **Multi-Agent Collaboration as Dialogue through Juxtaposition:** I structure multi-agent debates and consensus protocols (such as the friction between a quantitative trader and a risk analyst agent) as the intellectual "dialogue" that emerges when diverse artworks are placed adjacent to one another.
-3. **Context Curation as Spatial Limits:** I view the finite token context window as the "physical wall limits" of an exhibition room, developing custom lightweight MCP servers and dense RAG indexing schemas to prune background noise and enforce a strict Token Economy.
-4. **Frictionless HAI as Curatorial Translation:** Just as a curator translates complex, abstract art history into intuitive physical spaces for the public, I translate cold model logic and computation traces into zero-friction, natural interactions like *smoothie-reader*.
+AI agent architect with a background in contemporary art curation (MFA, Digital Arts) and eight-plus years leading exhibition and interactive-installation projects. A few habits from that work show up directly in how I design agent systems:
+
+- I plan agent routing the way I planned visitor routes through a gallery — explicitly, with no dead ends and no wasted steps.
+- Where a single model tends to rush to an answer, I use structured multi-agent debate instead (for example, a trader agent arguing against a risk agent before a decision is taken).
+- I keep context small on purpose. My MCP servers are narrow and return only the data that was asked for, because long contexts cost money and tend to drag accuracy down.
+
+Since 2024 I have built these systems in public repositories: a six-repo A-share quant stack, a 22-project automation lab, and a set of custom MCP servers — all developed PR by PR behind CI coverage gates.
 
 ---
 
 ## 🛠️ Technical Skills & Tooling
 
 ### 🤖 Agentic Pipelines & Harness Frameworks
-*   **Developer Harnesses:** Hands-on automation and codebase operations using `Claude Code`, `antigravity`, `OpenClaw`, `Hermes`, `OpenCode`, and `Oh My Pi (OMP)` — including a merged upstream contribution to OMP (PR #22140). I maintain private bibles/references for each harness plus an 8-part teardown of the Anthropic plugin/MCP ecosystem.
-*   **Token Optimization & Context Compilers:** Production-level usage of `rtk` (Rust Token Killer) transparent shell proxy to filter redundant terminal output, achieving **80% to 90%** token reduction in developer operations.
+*   **Developer Harnesses:** Daily codebase work with `Claude Code`, `antigravity`, `OpenClaw`, `Hermes`, `OpenCode`, and `Oh My Pi (OMP)` — including a merged upstream contribution to OMP (PR #22140). I keep reference notes on each of them, plus an 8-part breakdown of the Anthropic plugin/MCP ecosystem.
+*   **Token Optimization & Context Compilers:** I route shell output through `rtk` (Rust Token Killer), a transparent proxy that filters redundant terminal output — roughly **80% to 90%** fewer tokens in day-to-day agent work.
 *   **Custom MCP (Model Context Protocol) Integration:** Developing lightweight, single-purpose MCP servers in Python to bypass context-heavy standard tools, saving token window capacity.
 *   **PR-Driven Engineering & CI Gates:** All 50 active local projects developed worktree-isolated, one file per commit, behind `uv` + `ruff` + `mypy` + `pytest --cov` gates (per-project coverage floors, mostly ≥85%, up to 95%). Catalogued scale: 32 projects, 32,859 tests; 900+ PRs authored on GitHub.
 
-### 🎨 Generative Media Control & Aesthetics
-*   **Autonomous ComfyUI Workflows:** Programmatic pipeline construction using ComfyUI API (Flux, SDXL, regional prompting, ControlNet) to output consistent, high-fidelity visual assets under precise commercial design constraints.
+### 🎨 Generative Media
+*   **ComfyUI Workflows:** I drive ComfyUI through its API (Flux, SDXL, regional prompting, ControlNet; IP-Adapter in some pipelines) to produce consistent visuals for client work where the look has to stay on-brief.
 *   **Creative Programming:** TouchDesigner (interactive graphics), Processing (generative code), Arduino (physical computing), and advanced frontend styling.
 
 ### 💻 Languages & System Architecture
@@ -67,12 +69,12 @@ A cross-disciplinary **AI Agent Architect & Applied Research Engineer** with a u
 *   **Office-efficiency mini-apps (self-built):** Document pipeline — [`auto-pdf`](https://github.com/Golden0Voyager/auto-pdf) (Markdown→PDF engine with folder watching + LAN upload), [`auto-html`](https://github.com/Golden0Voyager/auto-html) (Markdown→HTML + SenseNova imagery), [`auto-lingo`](https://github.com/Golden0Voyager/auto-lingo) (multilingual translation service with OCR/STT/translation memory), [`auto-audiobook`](https://github.com/Golden0Voyager/auto-audiobook) (EPUB/MOBI/PDF→MP3); presentation & ops — [`auto-cue`](https://github.com/Golden0Voyager/auto-cue) (Textream, Swift macOS teleprompter), [`auto-form`](https://github.com/Golden0Voyager/auto-form) (Playwright form automation), [`auto-scrape`](https://github.com/Golden0Voyager/auto-scrape) (modular scraping framework), plus a daily check-in script collection.
 *   **News, data & curation pipelines:** [`auto-curation`](https://github.com/Golden0Voyager/auto-curation) (global exhibition data pipeline), [`auto-horizon`](https://github.com/Golden0Voyager/auto-horizon) (AI news radar customized from upstream Horizon, with MCP entry point), [`auto-github`](https://github.com/Golden0Voyager/auto-github) (GitHub trend curation via Actions), [`x-digest`](https://github.com/Golden0Voyager/x-digest) (200+ KOLs → 5-minute brief).
 *   **Media generation & creative experiments:** [`autoclip` (maintained fork)](https://github.com/Golden0Voyager/autoclip) (AI video clipping, fork of `zhouxiaoka/autoclip`, MCP server entry), [`auto-motion`](https://github.com/Golden0Voyager/auto-motion) (Agnes image/video scaffold), [`auto-fractal`](https://github.com/Golden0Voyager/auto-fractal) (《溯源与异化》 generative art), [`auto-animation`](https://github.com/Golden0Voyager/auto-animation) (18 web-animation experiences), plus local `auto_watermark` / `auto_cad` engines. Health side: [`auto-training`](https://github.com/Golden0Voyager/auto-training) (marathon coach) rides on Garmin/nutrition MCP telemetry.
-*   **Pattern:** Each `auto_*` tool is a complete loop (ingest → transform → deliver) with its own CI gate — the same curatorial frame applied to everyday automation.
+*   **Pattern:** Each `auto_*` tool is a complete loop (ingest → transform → deliver) with its own CI gate.
 
 ### 📖 smoothie-reader (AI-Assisted EPUB Reader & Zero-Friction UX)
 *   **Context:** One of my earliest personal tools, built when LLMs had weak spatial awareness and high latency.
 *   **Core Engineering:** Integrated `Edge-TTS` for natural audio synthesis, customized translation pipelines, and clean epub formatting.
-*   **HCI Innovation:** Instead of cluttering the UI with heavy sidebar chats, I hid the AI logic behind frictionless, context-aware highlights. Designed hidden micro-interactions and interactive Easter eggs to offset cognitive load, proving that the most effective AI assistant is one whose complexity remains invisible.
+*   **Interaction design:** No chat sidebar. Translation and chat sit behind a text highlight — select text, get help right there. A few small details and easter eggs reward exploring, without adding visible clutter.
 *   **GitHub:** [github.com/Golden0Voyager/smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader)
 
 ### 📈 quant-agents (formerly Trading-Agents-A-Share — Domestic A-Share Multi-Agent Quantitative Platform)
@@ -94,23 +96,23 @@ I maintain a structured study of Machine Learning and AI architecture research. 
 
 ### 1. MoE Architecture & System Efficiency (MLA / Model Optimization)
 *   *Key Readings:* DeepSeek-V2 (Multi-head Latent Attention / KV Cache compression), DeepSeek-V3 (Auxiliary-loss-free load balancing), FlashAttention 1 & 2 (IO-aware exact attention), QLoRA.
-*   *Practical Value:* Understanding the mathematical limitations of attention KV cache allows me to design deterministic routing pipelines that prevent memory bottlenecking in long-running agent contexts.
+*   *Why they matter here:* KV-cache limits are the practical reason I keep agent contexts short and split long jobs across parallel calls instead of one giant prompt.
 
 ### 2. Reinforcement Learning & Test-Time Compute (Reasoning Models)
 *   *Key Readings:* DeepSeek-R1 (Incentivizing reasoning behaviors via RL without SFT), DeepSeek-Prover-V1.5 (Theorem proving in Lean 4 via RMaxTS MCTS variant), DPO (Direct Preference Optimization), PRO.
-*   *Practical Value:* Designing agent state machines that mirror tree-search mechanisms for code verification and complex decision processes.
+*   *Why they matter here:* Tree-search ideas from theorem proving inform how my coding agents retry, branch, and verify steps instead of answering once and moving on.
 
 ### 3. World Models & Generative Simulation
 *   *Key Readings:* World Models (Ha & Schmidhuber 2018), GAIA-1 (Generative World Model for Autonomous Driving), DriveDreamer4D (4D Driving Scene Representation), SIMA 2 (Gemini-powered AI Agent for 3D Virtual Worlds), HY-World 2.0.
-*   *Practical Value:* Analyzing how neural networks simulate physical laws, applying these spatial concepts to improve 3D visual coherence in generative pipelines.
+*   *Why they matter here:* World-model papers explain why generated scenes fall apart physically — useful background when I need 3D-consistent output from a generation pipeline.
 
 ### 4. AI for Science & Automated Scientific Discovery
 *   *Key Readings:* AlphaFold 2 & AlphaFold 3 (Biomolecular structure prediction), Boltz-1, GNoME (Scaling deep learning for materials discovery), GraphCast (GNN weather forecasting), The AI Scientist-v2 (Agentic tree search for automated paper writing).
-*   *Practical Value:* Adapting automated research loops and tool-use topologies to standard software debugging pipelines.
+*   *Why they matter here:* The AI Scientist loop (propose, test, keep what works) is a template I borrow for local research automation and regression testing.
 
 ### 5. Multimodal Alignment & Computer Vision Baselines
 *   *Key Readings:* CLIP (Radford et al.), ViT (Dosovitskiy et al.), Swin Transformer (Shifted windows), ViLT (Minimal multimodal VLP), Janus-Pro (Unified multimodal understanding and generation).
-*   *Practical Value:* Fine-grained prompt weight design and guidance control in ComfyUI visual asset generation.
+*   *Why they matter here:* Alignment work like CLIP and ViT is the background behind how I set prompt weights and regional controls in generation pipelines.
 
 ---
 
