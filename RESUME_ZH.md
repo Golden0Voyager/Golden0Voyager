@@ -62,8 +62,11 @@
 *   **PR:** [`can1357/oh-my-pi#22140` — feat(images): honor compat.extraBody in openai-images transports](https://github.com/can1357/oh-my-pi/pull/22140)，修复 #22127。
 *   **改动:** 图片生成/编辑传输层开始合并模型 `compat.extraBody`，使供应商专属参数（如 SenseNova 的 `watermark: false`）可通过 `models.yml` 按模型配置；catalog 侧补窄类型、multipart 编辑的标量表单字段，并以测试锁定“编辑引用优先于 extraBody”的合并顺序。
 
-### 🤖 auto_* 自动化实验室（22 个项目）
-*   **系统:** [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) 统一调度 22 个单一职责自动化工具：[`auto-curation`](https://github.com/Golden0Voyager/auto-curation)（全球展览数据管线）、[`auto-audiobook`](https://github.com/Golden0Voyager/auto-audiobook)（有声书生成）、[`auto-horizon`](https://github.com/Golden0Voyager/auto-horizon)（AI 新闻雷达）、[`auto-github`](https://github.com/Golden0Voyager/auto-github)（开源趋势策展）、[`x-digest`](https://github.com/Golden0Voyager/x-digest)、[`auto-fractal`](https://github.com/Golden0Voyager/auto-fractal)（分形生成艺术）、[`auto-cue`](https://github.com/Golden0Voyager/auto-cue)（Textream，Swift macOS 提词器）、[`auto-training`](https://github.com/Golden0Voyager/auto-training)（马拉松教练）等。
+### 🤖 auto_* 实验室（22 个项目，三层结构）
+*   **总控:** [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) 是整个家族的“开关板”——统一注册表、共享 LLM 客户端与 MCP 聚合网关，下辖 22 个独立单一职责仓库（不做单体合并）。其中 MCP 原生成员（`auto-f1`、`auto-nutrition`）详见下方 MCP 章节。
+*   **办公效率小应用（自研）:** 文档管线——[`auto-pdf`](https://github.com/Golden0Voyager/auto-pdf)（Markdown→PDF 引擎，目录监控自动转换+局域网上传）、[`auto-html`](https://github.com/Golden0Voyager/auto-html)（Markdown→HTML + SenseNova 生图）、[`auto-lingo`](https://github.com/Golden0Voyager/auto-lingo)（多语言翻译服务，含 OCR/语音转文字/翻译记忆库）、[`auto-audiobook`](https://github.com/Golden0Voyager/auto-audiobook)（EPUB/MOBI/PDF→MP3 有声书）；演示与运维自动化——[`auto-cue`](https://github.com/Golden0Voyager/auto-cue)（Textream，Swift macOS 提词器）、[`auto-form`](https://github.com/Golden0Voyager/auto-form)（Playwright 表单自动化框架）、[`auto-scrape`](https://github.com/Golden0Voyager/auto-scrape)（模块化爬虫管道框架）以及每日签到脚本集。
+*   **资讯、数据与策展管线:** [`auto-curation`](https://github.com/Golden0Voyager/auto-curation)（全球展览数据管线）、[`auto-horizon`](https://github.com/Golden0Voyager/auto-horizon)（基于上游 Horizon 定制的 AI 新闻雷达，含 MCP 入口）、[`auto-github`](https://github.com/Golden0Voyager/auto-github)（GitHub Actions 每日开源趋势策展）、[`x-digest`](https://github.com/Golden0Voyager/x-digest)（200+ 科技 KOL → 5 分钟简报）。
+*   **媒体生成与创意实验:** [`autoclip`（维护 fork）](https://github.com/Golden0Voyager/autoclip)（AI 长视频切片，源自 `zhouxiaoka/autoclip`，自带 MCP server 入口）、[`auto-motion`](https://github.com/Golden0Voyager/auto-motion)（Agnes 图/视频生成脚手架）、[`auto-fractal`](https://github.com/Golden0Voyager/auto-fractal)（《溯源与异化》分形生成艺术）、[`auto-animation`](https://github.com/Golden0Voyager/auto-animation)（18 个网页动画体验），以及本地的 `auto_watermark` / `auto_cad` 引擎。健康侧的 [`auto-training`](https://github.com/Golden0Voyager/auto-training)（马拉松教练）建立在佳明/营养 MCP 遥测之上。
 *   **模式:** 每个 `auto_*` 都是一个完整闭环（摄入 → 变换 → 交付），各自带 CI 门禁——把策展的“框架思维”应用到日常自动化。
 
 ### 📖 smoothie-reader (AI 辅助 EPUB 阅读器与无感交互体验优化)
@@ -78,9 +81,9 @@
 *   **性能优化:** 微调系统 prompt payload，强制约束输出确定性的 JSON 结构，并确保多轮对话上下文始终收敛在标准窗口限制内。
 *   **GitHub:** [github.com/Golden0Voyager/quant-agents](https://github.com/Golden0Voyager/quant-agents)
 
-### 🔌 自定义微型 MCP 工具 (`garmin-mcp-lite`, `auto-nutrition`, `kimi-code-usage`, `sugar-bee`)
+### 🔌 自定义微型 MCP 工具 (`garmin-mcp-lite`, `auto-nutrition`, `kimi-code-usage`, `sugar-bee`, `auto-f1`, `auto-hub`)
 *   **项目背景:** 针对日常个人健康及开发 Telemetry，编写了专用的极简 Model Context Protocol 服务。
-*   **核心工程:** 使用 Python 编写低开销的本地服务，按模型调用需求精准解析特定的运动及膳食遥测数据。[`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) 将 80+ 个佳明 API 工具压缩为 10 个高密度工具；[`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage)（15★，我 star 最高的仓库）通过 CLI + MCP + VS Code 扩展追踪 Kimi 套餐额度；[`sugar-bee`](https://github.com/Golden0Voyager/sugar-bee) 以只读 MCP 查询对外提供家庭健康记录（血糖/血压/体重/用药）。
+*   **核心工程:** 使用 Python 编写低开销的本地服务，按模型调用需求精准解析特定的运动及膳食遥测数据。[`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) 将 80+ 个佳明 API 工具压缩为 10 个高密度工具；[`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage)（15★，我 star 最高的仓库）通过 CLI + MCP + VS Code 扩展追踪 Kimi 套餐额度；[`sugar-bee`](https://github.com/Golden0Voyager/sugar-bee) 以只读 MCP 查询对外提供家庭健康记录（血糖/血压/体重/用药）；[`auto-f1`](https://github.com/Golden0Voyager/auto-f1) 以 MCP 形式向智能体提供 F1 实时与历史遥测（OpenF1/FastF1，12+ 工具），[`auto-hub`](https://github.com/Golden0Voyager/auto-hub) 则把 `auto_*` 家族的 MCP 入口聚合为统一网关。
 *   **Token 策略:** 舍弃了臃肿的通用第三方集成方案，仅提供高度精简的 schema 载荷，有效消除智能体循环调用中的无用 Token 浪费。
 
 ---
