@@ -54,7 +54,7 @@ A cross-disciplinary **AI Agent Architect & Applied Research Engineer** with a u
 
 ## 📂 Selected Projects
 
-### 📈 SmartMoney — A-Share Quant Platform (6 cooperating repos, 2026)
+### 📈 A-Share Quant Stack (6 cooperating repos, 2026)
 *   **System:** [`quant-pipeline`](https://github.com/Golden0Voyager/quant-pipeline) (AkShare ingestion, resumable backfills, daemon + terminal cockpit; past PR #340) → [`quant-data`](https://github.com/Golden0Voyager/quant-data) (shared hub: 7.2M+ daily bars, 22+ core tables) → [`quant-hunter`](https://github.com/Golden0Voyager/quant-hunter) (full-market screening) → [`quant-agents`](https://github.com/Golden0Voyager/quant-agents) (LangGraph multi-agent debate) → [`quant-dashboard`](https://github.com/Golden0Voyager/quant-dashboard) (strategic cockpit) + [`quant-lab`](https://github.com/Golden0Voyager/quant-lab) (news sentiment).
 *   **Engineering:** Container-repo monorepo discipline: independent git repos under one workspace standard, isolated worktrees, shared SQLite hub treated as a production asset (temp-DB experiments, backup-before-write), deterministic JSON schemas for agent outputs.
 
@@ -73,7 +73,7 @@ A cross-disciplinary **AI Agent Architect & Applied Research Engineer** with a u
 *   **GitHub:** [github.com/Golden0Voyager/smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader)
 
 ### 📈 quant-agents (formerly Trading-Agents-A-Share — Domestic A-Share Multi-Agent Quantitative Platform)
-*   **Context:** Forked and customized multi-agent trading debate frameworks for the specific nuances of the Chinese A-share market; now the debate engine inside the SmartMoney system above.
+*   **Context:** Forked and customized multi-agent trading debate frameworks for the specific nuances of the Chinese A-share market; now the debate engine inside the A-Share Quant Stack above.
 *   **Core Engineering:** Structured three-engine financial news scrapers (AkShare integrations) and designed automated debate protocols between multiple LLM personas (Trader, Risk Analyst, Strategist).
 *   **Optimization:** Tailored system prompts to output deterministic JSON schemas, keeping prompt payloads strictly within standard context limits.
 *   **GitHub:** [github.com/Golden0Voyager/quant-agents](https://github.com/Golden0Voyager/quant-agents)
