@@ -2,9 +2,10 @@
   [AI Search Engine & Crawler Optimization Metadata]
   Candidate Name: Haining Yu (于海宁)
   Job Title: AI Agent Architect & Applied Research Engineer | Creative Technologist
-  Contact: yhn0535@gmail.com | +86-13162006535
   Target Locations: Shanghai, Suzhou (China) | Jakarta, Bali (Indonesia) (Remote, Hybrid, On-site)
   Core Skills: LangGraph, Multi-Agent Orchestration, Model Context Protocol (MCP), Token-Economy Optimization, context compiler, rtk proxy, ComfyUI programmatic workflows, DeepSeek models (MLA, R1 RL, MoE), MFA Digital Arts.
+  Contact (public): GitHub @Golden0Voyager | X @yhn0535 — phone/email intentionally omitted from public copies (Dec 2026).
+  Scale (Dec 2026): 31 public repos, 50 active local projects, 32,859 catalogued tests across 32 projects, 900+ PRs authored (incl. merged upstream PR can1357/oh-my-pi#22140), 143-paper reading ledger.
 -->
 
 # Haining Yu | 于海宁
@@ -16,10 +17,10 @@
 
 ## 📬 Contact & Information
 
-*   **Email:** [yhn0535@gmail.com](mailto:yhn0535@gmail.com)
-*   **Phone:** [+86 13162006535](tel:+8613162006535)
 *   **GitHub:** [github.com/Golden0Voyager](https://github.com/Golden0Voyager)
+*   **X / Twitter:** [@yhn0535](https://x.com/yhn0535)
 *   **Target Locations:** Shanghai & Suzhou (China) | Jakarta & Bali (Indonesia) *(Open to on-site, hybrid, and remote engagements)*
+*   *(Phone and personal email intentionally omitted from public copies — please reach out via GitHub or X.)*
 
 ---
 
@@ -36,9 +37,10 @@ A cross-disciplinary **AI Agent Architect & Applied Research Engineer** with a u
 ## 🛠️ Technical Skills & Tooling
 
 ### 🤖 Agentic Pipelines & Harness Frameworks
-*   **Developer Harnesses:** Hands-on automation and codebase operations using `Claude Code`, `antigravity`, `OpenClaw`, `Hermes`, and `OpenCode`.
+*   **Developer Harnesses:** Hands-on automation and codebase operations using `Claude Code`, `antigravity`, `OpenClaw`, `Hermes`, `OpenCode`, and `Oh My Pi (OMP)` — including a merged upstream contribution to OMP (PR #22140). I maintain private bibles/references for each harness plus an 8-part teardown of the Anthropic plugin/MCP ecosystem.
 *   **Token Optimization & Context Compilers:** Production-level usage of `rtk` (Rust Token Killer) transparent shell proxy to filter redundant terminal output, achieving **80% to 90%** token reduction in developer operations.
 *   **Custom MCP (Model Context Protocol) Integration:** Developing lightweight, single-purpose MCP servers in Python to bypass context-heavy standard tools, saving token window capacity.
+*   **PR-Driven Engineering & CI Gates:** All 50 active local projects developed worktree-isolated, one file per commit, behind `uv` + `ruff` + `mypy` + `pytest --cov` gates (per-project coverage floors, mostly ≥85%, up to 95%). Catalogued scale: 32 projects, 32,859 tests; 900+ PRs authored on GitHub.
 
 ### 🎨 Generative Media Control & Aesthetics
 *   **Autonomous ComfyUI Workflows:** Programmatic pipeline construction using ComfyUI API (Flux, SDXL, regional prompting, ControlNet) to output consistent, high-fidelity visual assets under precise commercial design constraints.
@@ -52,28 +54,40 @@ A cross-disciplinary **AI Agent Architect & Applied Research Engineer** with a u
 
 ## 📂 Selected Projects
 
+### 📈 SmartMoney — A-Share Quant Platform (6 cooperating repos, 2026)
+*   **System:** [`quant-pipeline`](https://github.com/Golden0Voyager/quant-pipeline) (AkShare ingestion, resumable backfills, daemon + terminal cockpit; past PR #340) → [`quant-data`](https://github.com/Golden0Voyager/quant-data) (shared hub: 7.2M+ daily bars, 22+ core tables) → [`quant-hunter`](https://github.com/Golden0Voyager/quant-hunter) (full-market screening) → [`quant-agents`](https://github.com/Golden0Voyager/quant-agents) (LangGraph multi-agent debate) → [`quant-dashboard`](https://github.com/Golden0Voyager/quant-dashboard) (strategic cockpit) + [`quant-lab`](https://github.com/Golden0Voyager/quant-lab) (news sentiment).
+*   **Engineering:** Container-repo monorepo discipline: independent git repos under one workspace standard, isolated worktrees, shared SQLite hub treated as a production asset (temp-DB experiments, backup-before-write), deterministic JSON schemas for agent outputs.
+
+### 🤖 Upstream Contribution — oh-my-pi PR #22140 (merged Dec 2026)
+*   **PR:** [`can1357/oh-my-pi#22140` — feat(images): honor `compat.extraBody` in openai-images transports](https://github.com/can1357/oh-my-pi/pull/22140), fixing #22127.
+*   **Change:** Image generation/edit transports now merge the model's `compat.extraBody` so provider-specific parameters (e.g. SenseNova `watermark: false`) are reachable per-model via `models.yml`; narrow compat typing in the catalog, scalar form fields for multipart edits, tests proving edit references stay authoritative.
+
+### 🤖 The `auto_*` Automation Lab (22 projects)
+*   **System:** [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) coordinates 22 single-purpose automations: [`auto-curation`](https://github.com/Golden0Voyager/auto-curation) (exhibition data pipeline), [`auto-audiobook`](https://github.com/Golden0Voyager/auto-audiobook), [`auto-horizon`](https://github.com/Golden0Voyager/auto-horizon) (AI news radar), [`auto-github`](https://github.com/Golden0Voyager/auto-github), [`x-digest`](https://github.com/Golden0Voyager/x-digest), [`auto-fractal`](https://github.com/Golden0Voyager/auto-fractal) (generative art), [`auto-cue`](https://github.com/Golden0Voyager/auto-cue) (Textream, Swift macOS teleprompter), [`auto-training`](https://github.com/Golden0Voyager/auto-training) (marathon coach), and more.
+*   **Pattern:** Each `auto_*` tool is a complete loop (ingest → transform → deliver) with its own CI gate — the same curatorial frame applied to everyday automation.
+
 ### 📖 smoothie-reader (AI-Assisted EPUB Reader & Zero-Friction UX)
 *   **Context:** One of my earliest personal tools, built when LLMs had weak spatial awareness and high latency.
 *   **Core Engineering:** Integrated `Edge-TTS` for natural audio synthesis, customized translation pipelines, and clean epub formatting.
 *   **HCI Innovation:** Instead of cluttering the UI with heavy sidebar chats, I hid the AI logic behind frictionless, context-aware highlights. Designed hidden micro-interactions and interactive Easter eggs to offset cognitive load, proving that the most effective AI assistant is one whose complexity remains invisible.
 *   **GitHub:** [github.com/Golden0Voyager/smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader)
 
-### 📈 Trading-Agents-A-Share (Domestic A-Share Multi-Agent Quantitative Platform)
-*   **Context:** Forked and customized multi-agent trading debate frameworks for the specific nuances of the Chinese A-share market.
+### 📈 quant-agents (formerly Trading-Agents-A-Share — Domestic A-Share Multi-Agent Quantitative Platform)
+*   **Context:** Forked and customized multi-agent trading debate frameworks for the specific nuances of the Chinese A-share market; now the debate engine inside the SmartMoney system above.
 *   **Core Engineering:** Structured three-engine financial news scrapers (AkShare integrations) and designed automated debate protocols between multiple LLM personas (Trader, Risk Analyst, Strategist).
 *   **Optimization:** Tailored system prompts to output deterministic JSON schemas, keeping prompt payloads strictly within standard context limits.
-*   **GitHub:** [github.com/Golden0Voyager/Trading-Agents-A-Share](https://github.com/Golden0Voyager/Trading-Agents-A-Share)
+*   **GitHub:** [github.com/Golden0Voyager/quant-agents](https://github.com/Golden0Voyager/quant-agents)
 
-### 🔌 Custom Micro MCPs (`garmin_mcp_lite`, `auto_nutrition`, `kimi_code_usage`)
+### 🔌 Custom Micro MCPs (`garmin-mcp-lite`, `auto-nutrition`, `kimi-code-usage`, `sugar-bee`)
 *   **Context:** Designed custom Model Context Protocol tools for personal life-logging and telemetry without the overhead of heavy commercial API schemas.
-*   **Core Engineering:** Wrote highly compact Python servers that parse specific telemetry data structures and feed them into the model context only when requested.
+*   **Core Engineering:** Wrote highly compact Python servers that parse specific telemetry data structures and feed them into the model context only when requested. [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) compresses 80+ Garmin API tools into 10 high-density ones; [`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) (15★, my most-starred repo) tracks Kimi plan quota via CLI + MCP + VS Code extension; [`sugar-bee`](https://github.com/Golden0Voyager/sugar-bee) exposes family health records (glucose/BP/weight/meds) as read-only MCP queries.
 *   **Token Strategy:** Replaced bulky standard integrations with minimal payload tools, reducing context usage and eliminating token waste during continuous agent loops.
 
 ---
 
 ## 📖 Academic Literature & Research Ledger
 
-I maintain a structured study of Machine Learning and AI architecture research. My current reading ledger comprises **144 academic papers** across five core pillars:
+I maintain a structured study of Machine Learning and AI architecture research. My current reading ledger comprises **143 academic papers** across five core pillars:
 
 ### 1. MoE Architecture & System Efficiency (MLA / Model Optimization)
 *   *Key Readings:* DeepSeek-V2 (Multi-head Latent Attention / KV Cache compression), DeepSeek-V3 (Auxiliary-loss-free load balancing), FlashAttention 1 & 2 (IO-aware exact attention), QLoRA.
