@@ -2,7 +2,7 @@
   [AI 搜索引擎与大模型爬虫抓取优化元数据]
   候选人姓名: 于海宁 (Haining Yu)
   求职意向: AI Agent 架构师 & 应用研发工程师 | 创意技术专家 (Creative Technologist)
-  期望工作地点: 上海、苏州 (中国) | 雅加达、巴厘岛 (印度尼西亚) | 接受远程、混合或驻场办公
+  地点: 上海 (中国) | 接受远程、混合或驻场办公
   核心技术栈: LangGraph, 多智能体协同编排, Model Context Protocol (MCP) 自定义开发, Token 经济学, 提示词与上下文编译器优化 (rtk 代理), Python 语义索引 RAG, ComfyUI 生成式管线, 140+ ML文献阅读 (DeepSeek MLA/R1/MoE, FlashAttention), 数字艺术硕士 (MFA).
   公开联系方式: GitHub @Golden0Voyager | X @yhn0535 — 电话与个人邮箱自 2026-12 起不出现在公开版本中。
   规模 (2026-12): 31 个公开仓库、50 个活跃本地项目、32 个项目共 32,859 个测试、900+ 个 PR(含已合入的上游 PR can1357/oh-my-pi#22140)、143 篇论文阅读账本。
@@ -19,31 +19,33 @@
 
 *   **GitHub:** [github.com/Golden0Voyager](https://github.com/Golden0Voyager)
 *   **X / Twitter:** [@yhn0535](https://x.com/yhn0535)
-*   **目标地点:** 上海 & 苏州 (中国) | 雅加达 & 巴厘岛 (印度尼西亚) *(接受驻场、混合办公及远程协作)*
+*   **地点:** 上海 (中国) *(接受远程、混合办公及驻场合作)*
 *   *(电话与个人邮箱自 2026-12 起不出现在公开版本中，请通过 GitHub 或 X 联系。)*
 
 ---
 
 ## 🧑‍💻 个人简介
 
-一位跨学科的 **AI Agent 架构与应用研发工程师**，拥有 **当代艺术策展与数字艺术硕士 (MFA)** 的独特背景。拥有 8 年以上文化艺术项目管理及互动装置落地经验，擅长将**“策展思维”**应用于大模型智能体系统与人机协同的架构设计中：
-1. **工作流拓扑即空间动线**：将多智能体协作、分支判定拓扑视为展览的“空间动线设计”，精心编排信息流的传递与任务承接，有效解决智能体运行中的冗余计算与死循环。
-2. **多角色协作即并置对话**：将多 Agent 之间的辩论与协同（如 A股量化分析中 Trader 与风控的博弈）视为不同媒介艺术品并置所产生的“对话关系”，编排高度内敛、具备自我纠偏能力的智能体共识协议。
-3. **上下文过滤即展位控制**：视大模型有限的 Token 上下文窗口为展墙的“物理展位限制”，通过开发高定制的极简 MCP 工具与高密度的 RAG 语义索引机制，进行有逻辑的“背景信息降噪”，将 Token 经济学贯彻到架构底层。
-4. **人机无感交互即展陈转译**：正如策展人向公众转译晦涩的艺术史一样，我致力于将底层冷冰冰的代码执行和模型输出，转化为类似 smoothie-reader 这样低认知负荷、顺滑自然的“隐形 AI”用户交互体验。
+AI Agent 架构与应用研发工程师，背景是当代艺术策展与数字艺术硕士 (MFA)，有 8 年以上展览与互动装置项目经验。展览工作里养成的几个习惯，直接用在了智能体系统设计上：
+
+- 规划观众在展场里的路线，和规划 Agent 之间如何交接任务很像——路径要画清楚，不要有死胡同，也不要让人白跑回头路。
+- 单模型容易急着给答案，所以关键决策我用结构化多智能体辩论，比如量化栈里的交易员 Agent 和风控 Agent 先吵一架再下结论。
+- 上下文窗口就像展墙空间，总归有限。我的 MCP 工具刻意做得很窄，只返回被问到的数据；长上下文既费钱，也容易拉低效果。
+
+2024 年起这些系统都在公开仓库里开发：六仓协同的 A 股量化栈、22 个项目的自动化实验室、一组定制 MCP 服务器，全部 PR 驱动、带 CI 覆盖率门禁。
 
 ---
 
 ## 🛠️ 技术栈与工具箱
 
 ### 🤖 智能体管线与开发 Harness 框架
-*   **开发者工具链:** 熟练使用 `Claude Code`、`antigravity`、`OpenClaw`、`Hermes`、`OpenCode` 与 `Oh My Pi (OMP)` 进行高度自动化的代码库工程操作——包括向 OMP 上游合入的真实贡献（PR #22140）。我为每个 Harness 维护了私有的圣经级参考文档，并完成了 Anthropic 插件/MCP 生态的 8 篇拆解。
-*   **Token 优化与上下文编译:** 通过配置 `rtk` (Rust Token Killer) 透明终端代理，过滤冗余命令回显，在实际开发中削减了 **80% 到 90%** 的 Token 消耗。
+*   **开发者工具链:** 日常用 `Claude Code`、`antigravity`、`OpenClaw`、`Hermes`、`OpenCode` 与 `Oh My Pi (OMP)` 做代码库工程——包括向 OMP 上游合入的贡献（PR #22140）。每个工具我都留了参考笔记，Anthropic 插件/MCP 生态另写了 8 篇拆解。
+*   **Token 优化与上下文编译:** 命令输出先过一遍 `rtk` (Rust Token Killer) 透明代理，滤掉冗余回显，日常 Agent 工作里大约省下 **80% 到 90%** 的 Token。
 *   **自定义 MCP (Model Context Protocol):** 使用 Python 编写轻量化、单一功能的 MCP 服务器，替代体积庞大的通用协议，有效精简模型上下文窗口载荷。
 *   **PR 驱动工程与 CI 门禁:** 50 个活跃本地项目全部采用 worktree 隔离、一文件一 commit 的开发纪律，质量门禁为 `uv` + `ruff` + `mypy` + `pytest --cov`（各项目覆盖率阈值多为 ≥85%，最高 95%）。目录统计口径：32 个项目共 32,859 个测试；GitHub 上累计 900+ 个 PR。
 
-### 🎨 生成式媒介控制与美学落地
-*   **自动化 ComfyUI 工作流:** 使用 Python 通过 ComfyUI API 实现程序化控制，结合 Flux、SDXL、ControlNet、IP-Adapter 和区域提示词 (regional prompting)，在特定商业美学规范下实现稳定、高一致性的视觉资产输出。
+### 🎨 生成式媒体
+*   **ComfyUI 工作流:** 通过 ComfyUI API 编程驱动（Flux、SDXL、区域提示、ControlNet，部分管线加 IP-Adapter），为视觉要求严格的客户项目产出稳定一致的图。
 *   **创意编程与交互:** 熟练掌握 TouchDesigner (互动图形)、Processing (生成式代码)、Arduino (硬件交互) 以及高级前端 CSS 视觉表现。
 
 ### 💻 编程语言与系统架构
@@ -67,12 +69,12 @@
 *   **办公效率小应用（自研）:** 文档管线——[`auto-pdf`](https://github.com/Golden0Voyager/auto-pdf)（Markdown→PDF 引擎，目录监控自动转换+局域网上传）、[`auto-html`](https://github.com/Golden0Voyager/auto-html)（Markdown→HTML + SenseNova 生图）、[`auto-lingo`](https://github.com/Golden0Voyager/auto-lingo)（多语言翻译服务，含 OCR/语音转文字/翻译记忆库）、[`auto-audiobook`](https://github.com/Golden0Voyager/auto-audiobook)（EPUB/MOBI/PDF→MP3 有声书）；演示与运维自动化——[`auto-cue`](https://github.com/Golden0Voyager/auto-cue)（Textream，Swift macOS 提词器）、[`auto-form`](https://github.com/Golden0Voyager/auto-form)（Playwright 表单自动化框架）、[`auto-scrape`](https://github.com/Golden0Voyager/auto-scrape)（模块化爬虫管道框架）以及每日签到脚本集。
 *   **资讯、数据与策展管线:** [`auto-curation`](https://github.com/Golden0Voyager/auto-curation)（全球展览数据管线）、[`auto-horizon`](https://github.com/Golden0Voyager/auto-horizon)（基于上游 Horizon 定制的 AI 新闻雷达，含 MCP 入口）、[`auto-github`](https://github.com/Golden0Voyager/auto-github)（GitHub Actions 每日开源趋势策展）、[`x-digest`](https://github.com/Golden0Voyager/x-digest)（200+ 科技 KOL → 5 分钟简报）。
 *   **媒体生成与创意实验:** [`autoclip`（维护 fork）](https://github.com/Golden0Voyager/autoclip)（AI 长视频切片，源自 `zhouxiaoka/autoclip`，自带 MCP server 入口）、[`auto-motion`](https://github.com/Golden0Voyager/auto-motion)（Agnes 图/视频生成脚手架）、[`auto-fractal`](https://github.com/Golden0Voyager/auto-fractal)（《溯源与异化》分形生成艺术）、[`auto-animation`](https://github.com/Golden0Voyager/auto-animation)（18 个网页动画体验），以及本地的 `auto_watermark` / `auto_cad` 引擎。健康侧的 [`auto-training`](https://github.com/Golden0Voyager/auto-training)（马拉松教练）建立在佳明/营养 MCP 遥测之上。
-*   **模式:** 每个 `auto_*` 都是一个完整闭环（摄入 → 变换 → 交付），各自带 CI 门禁——把策展的“框架思维”应用到日常自动化。
+*   **模式:** 每个 `auto_*` 都是一个完整闭环（摄入 → 变换 → 交付），各自带 CI 门禁。
 
 ### 📖 smoothie-reader (AI 辅助 EPUB 阅读器与无感交互体验优化)
 *   **项目背景:** 个人早期开发的轻量级工具，当时大模型对于视觉前端的感知与空间排版理解尚弱。
 *   **核心工程:** 集成 `Edge-TTS` 语音合成接口，定制翻译处理逻辑，实现精细的 EPUB 格式解析。
-*   **交互创新:** 摒弃了在界面侧边塞满笨重聊天框的常规做法，将 AI 功能无感地编织在文本的高亮取词等微交互中。设计了隐藏式的小设计与体验彩蛋，消减用户认知负荷，以隐形设计 (Invisible Design) 弥补模型对前端视觉的感知缺失。
+*   **交互设计:** 没有聊天侧边栏。翻译和对话都藏在文本高亮之后——选中文字，就地得到帮助。界面里埋了几个小细节和彩蛋，值得慢慢发现，但不会添乱。
 *   **GitHub:** [github.com/Golden0Voyager/smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader)
 
 ### 📈 quant-agents（原 Trading-Agents-A-Share，国内 A 股多智能体量化交易辩论平台）
@@ -94,23 +96,23 @@
 
 ### 1. MoE 架构与系统计算效率 (MLA / 架构优化)
 *   *核心研读:* DeepSeek-V2 (Multi-head Latent Attention / KV Cache 潜在投影压缩技术)、DeepSeek-V3 (无辅助损失负载均衡与多 Token 预测目标)、FlashAttention 1 & 2 (基于 IO 感知的注意力机制计算优化)、QLoRA。
-*   *工程应用:* 深入理解 attention 计算中的 KV cache 硬件限制，帮助我在构建长上下文 Agent 系统时，合理设计并发分流与数据路由，规避内存瓶颈。
+*   *对我的实际意义:* KV cache 的硬件限制，正是我刻意保持 Agent 上下文短、把长任务拆成并行调用而不是一个巨型 prompt 的原因。
 
 ### 2. 强化学习与推理阶段计算 (Reasoning Models / 对齐算法)
 *   *核心研读:* DeepSeek-R1 (无 SFT 前置的大规模强化学习推理涌现)、DeepSeek-Prover-V1.5 (基于 Lean 4 定理证明的 RMaxTS 蒙特卡洛树搜索变体)、DPO (直接偏好优化)、PRO (偏好排序优化)。
-*   *工程应用:* 借鉴定理证明中的多分支树搜索与 intrinsic reward 探索机制，用于优化软件工程 Agent 的代码自我检索与自动 Debug 路径选择。
+*   *对我的实际意义:* 定理证明里的树搜索思路，影响了我让编码 Agent 如何重试、分支和校验步骤，而不是答一次就往下走。
 
 ### 3. 世界模型与生成式仿真模拟
 *   *核心研读:* World Models (Ha & Schmidhuber 2018 经典世界模型)、GAIA-1 (自动驾驶生成式世界模型)、DriveDreamer4D (四维驾驶场景世界模型数据生成)、SIMA 2 (基于 Gemini 的 3D 虚拟世界交互 Agent)、HY-World 2.0。
-*   *工程应用:* 解析神经网络模拟物理规律与高维动力学的机制，并将这些空间表征概念应用于 ComfyUI 的高保真 3D 视觉一致性生成中。
+*   *对我的实际意义:* 世界模型一类论文解释了生成画面为什么会不符合物理规律——当我需要 3D 一致的生成结果时，这些背景很有用。
 
 ### 4. AI for Science 与自动化科学探索
 *   *核心研读:* AlphaFold 2 & AlphaFold 3 (精确预测生物大分子交互作用)、Boltz-1、GNoME (大模型驱动晶体与无机材料发现)、GraphCast (中程全球天气预报 GNN 网络)、The AI Scientist-v2 (基于 Agent 树搜索的自动化端到端学术发现)。
-*   *工程应用:* 学习自动科学发现的闭环拓扑结构，反哺本地代码库诊断与软件回归测试流程的设计。
+*   *对我的实际意义:* AI Scientist 那种提假设、做实验、留好用者的循环，我借来做本地研究自动化和回归测试。
 
 ### 5. 多模态对齐与计算机视觉基石
 *   *核心研读:* CLIP、ViT (Vision Transformer 分块编码)、Swin Transformer (基于滑动窗口的线性复杂度自注意力)、ViLT (极简无卷积多模态预训练)、Janus-Pro (多模态理解与生成的统一模型与数据缩放)。
-*   *工程应用:* 精细化设计 ComfyUI 流程中的权重映射与条件控制节点，实现对图像局部美学的高精度干预。
+*   *对我的实际意义:* CLIP、ViT 一类对齐工作，是我在生成管线里设置提示词权重与区域控制的背景知识。
 
 ---
 
