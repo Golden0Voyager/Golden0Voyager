@@ -55,7 +55,7 @@
 ## 📂 精选技术项目
 
 ### 📈 A-Share Quant Stack — A 股量化系统（6 仓协同，2026）
-*   **系统链路:** [`quant-pipeline`](https://github.com/Golden0Voyager/quant-pipeline)（AkShare 数据管线，断点续传+守护进程+终端面板，已超 PR #340）→ [`quant-data`](https://github.com/Golden0Voyager/quant-data)（共享数据中台：720 万+ 行日线、22+ 张核心表）→ [`quant-hunter`](https://github.com/Golden0Voyager/quant-hunter)（全市场选股）→ [`quant-agents`](https://github.com/Golden0Voyager/quant-agents)（LangGraph 多智能体辩论引擎）→ [`quant-dashboard`](https://github.com/Golden0Voyager/quant-dashboard)（战略指挥看板）+ [`quant-lab`](https://github.com/Golden0Voyager/quant-lab)（新闻情感分析）。
+*   **系统链路:** [`quant-pipeline`](https://github.com/Golden0Voyager/quant-pipeline)（AkShare 数据管线，断点续传+守护进程+终端面板，已超 PR #344）→ [`quant-data`](https://github.com/Golden0Voyager/quant-data)（共享数据中台：720 万+ 行日线、22+ 张核心表）→ [`quant-hunter`](https://github.com/Golden0Voyager/quant-hunter)（全市场选股）→ [`quant-agents`](https://github.com/Golden0Voyager/quant-agents)（LangGraph 多智能体辩论引擎）→ [`quant-dashboard`](https://github.com/Golden0Voyager/quant-dashboard)（战略指挥看板）+ [`quant-lab`](https://github.com/Golden0Voyager/quant-lab)（新闻情感分析）。
 *   **工程纪律:** Container Repo 工作区规范——独立 Git 仓库、worktree 隔离开发、共享 SQLite 中台按生产资产对待（临时库实验、写前备份）、智能体输出强制确定性 JSON Schema。
 
 ### 🤖 上游贡献 — oh-my-pi PR #22140（2026-12 已合入）
