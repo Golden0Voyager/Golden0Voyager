@@ -187,37 +187,41 @@ One rule falls out of using all of them: keep the context small and the instruct
 
 ---
 
-## 🏛️ Museum & Digital Installations (2015–2024)
+## 🏛️ Museum work (2015–2024)
 
 <details>
-  <summary><strong>🌌 UNKNOWN (未知) — Yin Xiuzhen, ZHI Art Museum (Curator & Executive Director)</strong></summary>
+  <summary><strong>新绎美术馆 Xinyi Art Museum, Beijing — Exhibition Director, 2024</strong></summary>
   <ul>
-    <li>Three-story interactive installation: real-time global news APIs + visitor facial sentiment mapped to an AI visual generator on a 4-meter LED ring.</li>
-    <li>Each day's aggregated visitor sentiment was printed as a small 3D celestial model — a physical object visitors could take away as a record of the day.</li>
+    <li>Ran the exhibition programme across 14 galleries — scheduling, layout, and narrative — with an on-site team of 10.</li>
+    <li>Built and deployed a local RAG index over the museum's internal historical archive, used for translation checks, bilingual documentation, and curatorial research.</li>
+    <li>Coordinated international participation for the first Xinyi International Biennale, working with curators including Fumio Nanjo and handling technical requirements for hundreds of artists.</li>
   </ul>
 </details>
 
 <details>
-  <summary><strong>🗣️ Artist Dialogue Prototype (AI RAG over cultural archives)</strong></summary>
+  <summary><strong>火栗喜特 Fire Chestnut Studio, Shanghai — Founder, 2022–2024</strong></summary>
   <ul>
-    <li>Hundreds of pages of catalogs, letters, and critiques indexed into a knowledge base powering historically-grounded multi-turn dialogues with deceased artists.</li>
+    <li>Studio work for premium brands and museums: physical space narrative plus digital interactive touchpoints, from concept to on-site delivery.</li>
+    <li>Key projects: Deqing 《预演与复写》 pavilion and the Moganshan International Design Exhibition (curation and interactive delivery); Beijing Sound Art Museum (spatial planning and collection structure); Shanghai Poly Expo Mansion (brand strategy and art-installation coordination).</li>
+    <li>ARTiSTORY (art director): location-based entertainment concepts built on licensed museum IP such as the British Museum and the Louvre.</li>
   </ul>
 </details>
 
 <details>
-  <summary><strong>🎨 "Your Cubist Portrait" & ARTiSTORY LBE</strong></summary>
+  <summary><strong>花样年·知美术馆 ZHI Art Museum, Chengdu/Shanghai — Curator & Executive Director, 2018–2021</strong></summary>
   <ul>
-    <li>Neural style-transfer portraits printed on dye-sublimation hardware for museum visitors in real time.</li>
-    <li>Location-based entertainment concepts for premium spaces (Poly Expo Mansion, Beijing Sound Art Museum, Deqing — 《预演与复写》), spanning brand, architects, and vendors.</li>
+    <li>Responsible for museum operations, budgets, and the exhibition schedule — three to four major exhibitions a year under an academic board — managing an 8-person cross-functional team.</li>
+    <li>《未知》<i>Unknown</i> by Yin Xiuzhen: coordinated the technical pipeline behind the installation — real-time API sentiment streams, real-time visual output, and daily high-precision 3D-printed models.</li>
+    <li>《生长》<i>Growth</i>, an international bio-art exhibition that brought laboratory telemetry into digital exhibits; also launched the museum's "知·造" (ZHI-MADE) design brand.</li>
   </ul>
 </details>
 
 <details>
-  <summary><strong>🏛️ Exhibition leadership</strong></summary>
+  <summary><strong>Early career, Shanghai — 2015–2018</strong></summary>
   <ul>
-    <li><b>Xinyi Art Museum, Beijing</b> — Exhibition Director (2024): 14 galleries, 10-person team; first Xinyi International Biennale with Fumio Nanjo; deployed a local RAG system for curatorial research.</li>
-    <li><b>ZHI Art Museum (Huayuan)</b> — Curator & Executive Director (2018–2021): 3–4 major exhibitions/year, "ZHI-MADE" design brand, bio-art exhibition 《生长》.</li>
-    <li><b>Fire Chestnut (火栗喜特) Studio, Shanghai</b> — Founder & Brand/Planning Director (2022–2024): premium-brand spatial narratives and interactive touchpoints.</li>
+    <li>上海瀚源文化 (Senior Curation Manager, 2016–2018): led concept, budget, and stakeholder coordination for the Tongji University 110th Anniversary exhibition hall.</li>
+    <li>上海源谷文化传媒 (Project Manager / Curator Assistant, 2015–2016): logistics, customs clearance, and legal documentation for imported blockbuster exhibitions (Picasso, Warhol, Egyptian antiquities touring China); coordinated the team's first Samsung Gear VR viewing setups inside exhibition galleries.</li>
+    <li>Solo exhibitions: 《映像誌·荒城迹忆》 at Yantai Urban Art Museum (2015) and the MFA graduation show 《DILEMMA (限境)》 at Bowling Green State University (2014).</li>
   </ul>
 </details>
 
