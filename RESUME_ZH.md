@@ -2,9 +2,10 @@
   [AI 搜索引擎与大模型爬虫抓取优化元数据]
   候选人姓名: 于海宁 (Haining Yu)
   求职意向: AI Agent 架构师 & 应用研发工程师 | 创意技术专家 (Creative Technologist)
-  联系电话: +86-13162006535 | 邮箱: yhn0535@gmail.com
   期望工作地点: 上海、苏州 (中国) | 雅加达、巴厘岛 (印度尼西亚) | 接受远程、混合或驻场办公
   核心技术栈: LangGraph, 多智能体协同编排, Model Context Protocol (MCP) 自定义开发, Token 经济学, 提示词与上下文编译器优化 (rtk 代理), Python 语义索引 RAG, ComfyUI 生成式管线, 140+ ML文献阅读 (DeepSeek MLA/R1/MoE, FlashAttention), 数字艺术硕士 (MFA).
+  公开联系方式: GitHub @Golden0Voyager | X @yhn0535 — 电话与个人邮箱自 2026-12 起不出现在公开版本中。
+  规模 (2026-12): 31 个公开仓库、50 个活跃本地项目、32 个项目共 32,859 个测试、900+ 个 PR(含已合入的上游 PR can1357/oh-my-pi#22140)、143 篇论文阅读账本。
 -->
 
 # 于海宁 | Haining Yu
@@ -16,10 +17,10 @@
 
 ## 📬 联系方式与目标地点
 
-*   **邮箱:** [yhn0535@gmail.com](mailto:yhn0535@gmail.com)
-*   **电话:** [+86 13162006535](tel:+8613162006535)
 *   **GitHub:** [github.com/Golden0Voyager](https://github.com/Golden0Voyager)
+*   **X / Twitter:** [@yhn0535](https://x.com/yhn0535)
 *   **目标地点:** 上海 & 苏州 (中国) | 雅加达 & 巴厘岛 (印度尼西亚) *(接受驻场、混合办公及远程协作)*
+*   *(电话与个人邮箱自 2026-12 起不出现在公开版本中，请通过 GitHub 或 X 联系。)*
 
 ---
 
@@ -36,9 +37,10 @@
 ## 🛠️ 技术栈与工具箱
 
 ### 🤖 智能体管线与开发 Harness 框架
-*   **开发者工具链:** 熟练使用 `Claude Code`、`antigravity`、`OpenClaw`、`Hermes` 和 `OpenCode` 进行高度自动化的代码库工程操作。
+*   **开发者工具链:** 熟练使用 `Claude Code`、`antigravity`、`OpenClaw`、`Hermes`、`OpenCode` 与 `Oh My Pi (OMP)` 进行高度自动化的代码库工程操作——包括向 OMP 上游合入的真实贡献（PR #22140）。我为每个 Harness 维护了私有的圣经级参考文档，并完成了 Anthropic 插件/MCP 生态的 8 篇拆解。
 *   **Token 优化与上下文编译:** 通过配置 `rtk` (Rust Token Killer) 透明终端代理，过滤冗余命令回显，在实际开发中削减了 **80% 到 90%** 的 Token 消耗。
 *   **自定义 MCP (Model Context Protocol):** 使用 Python 编写轻量化、单一功能的 MCP 服务器，替代体积庞大的通用协议，有效精简模型上下文窗口载荷。
+*   **PR 驱动工程与 CI 门禁:** 50 个活跃本地项目全部采用 worktree 隔离、一文件一 commit 的开发纪律，质量门禁为 `uv` + `ruff` + `mypy` + `pytest --cov`（各项目覆盖率阈值多为 ≥85%，最高 95%）。目录统计口径：32 个项目共 32,859 个测试；GitHub 上累计 900+ 个 PR。
 
 ### 🎨 生成式媒介控制与美学落地
 *   **自动化 ComfyUI 工作流:** 使用 Python 通过 ComfyUI API 实现程序化控制，结合 Flux、SDXL、ControlNet、IP-Adapter 和区域提示词 (regional prompting)，在特定商业美学规范下实现稳定、高一致性的视觉资产输出。
@@ -52,28 +54,40 @@
 
 ## 📂 精选技术项目
 
+### 📈 SmartMoney — A 股量化平台（6 仓协同，2026）
+*   **系统链路:** [`quant-pipeline`](https://github.com/Golden0Voyager/quant-pipeline)（AkShare 数据管线，断点续传+守护进程+终端面板，已超 PR #340）→ [`quant-data`](https://github.com/Golden0Voyager/quant-data)（共享数据中台：720 万+ 行日线、22+ 张核心表）→ [`quant-hunter`](https://github.com/Golden0Voyager/quant-hunter)（全市场选股）→ [`quant-agents`](https://github.com/Golden0Voyager/quant-agents)（LangGraph 多智能体辩论引擎）→ [`quant-dashboard`](https://github.com/Golden0Voyager/quant-dashboard)（战略指挥看板）+ [`quant-lab`](https://github.com/Golden0Voyager/quant-lab)（新闻情感分析）。
+*   **工程纪律:** Container Repo 工作区规范——独立 Git 仓库、worktree 隔离开发、共享 SQLite 中台按生产资产对待（临时库实验、写前备份）、智能体输出强制确定性 JSON Schema。
+
+### 🤖 上游贡献 — oh-my-pi PR #22140（2026-12 已合入）
+*   **PR:** [`can1357/oh-my-pi#22140` — feat(images): honor compat.extraBody in openai-images transports](https://github.com/can1357/oh-my-pi/pull/22140)，修复 #22127。
+*   **改动:** 图片生成/编辑传输层开始合并模型 `compat.extraBody`，使供应商专属参数（如 SenseNova 的 `watermark: false`）可通过 `models.yml` 按模型配置；catalog 侧补窄类型、multipart 编辑的标量表单字段，并以测试锁定“编辑引用优先于 extraBody”的合并顺序。
+
+### 🤖 auto_* 自动化实验室（22 个项目）
+*   **系统:** [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) 统一调度 22 个单一职责自动化工具：[`auto-curation`](https://github.com/Golden0Voyager/auto-curation)（全球展览数据管线）、[`auto-audiobook`](https://github.com/Golden0Voyager/auto-audiobook)（有声书生成）、[`auto-horizon`](https://github.com/Golden0Voyager/auto-horizon)（AI 新闻雷达）、[`auto-github`](https://github.com/Golden0Voyager/auto-github)（开源趋势策展）、[`x-digest`](https://github.com/Golden0Voyager/x-digest)、[`auto-fractal`](https://github.com/Golden0Voyager/auto-fractal)（分形生成艺术）、[`auto-cue`](https://github.com/Golden0Voyager/auto-cue)（Textream，Swift macOS 提词器）、[`auto-training`](https://github.com/Golden0Voyager/auto-training)（马拉松教练）等。
+*   **模式:** 每个 `auto_*` 都是一个完整闭环（摄入 → 变换 → 交付），各自带 CI 门禁——把策展的“框架思维”应用到日常自动化。
+
 ### 📖 smoothie-reader (AI 辅助 EPUB 阅读器与无感交互体验优化)
 *   **项目背景:** 个人早期开发的轻量级工具，当时大模型对于视觉前端的感知与空间排版理解尚弱。
 *   **核心工程:** 集成 `Edge-TTS` 语音合成接口，定制翻译处理逻辑，实现精细的 EPUB 格式解析。
 *   **交互创新:** 摒弃了在界面侧边塞满笨重聊天框的常规做法，将 AI 功能无感地编织在文本的高亮取词等微交互中。设计了隐藏式的小设计与体验彩蛋，消减用户认知负荷，以隐形设计 (Invisible Design) 弥补模型对前端视觉的感知缺失。
 *   **GitHub:** [github.com/Golden0Voyager/smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader)
 
-### 📈 Trading-Agents-A-Share (国内 A 股多智能体量化交易辩论平台)
-*   **项目背景:** 针对国内 A 股市场特征，定制并优化了多智能体金融交易决策与辩论框架。
+### 📈 quant-agents（原 Trading-Agents-A-Share，国内 A 股多智能体量化交易辩论平台）
+*   **项目背景:** 针对国内 A 股市场特征，定制并优化了多智能体金融交易决策与辩论框架，现为上方 SmartMoney 系统的辩论引擎。
 *   **核心工程:** 构建了基于 AkShare 的三引擎财经新闻抓取系统，设计了交易员、风控师和策略师之间的多角色自动辩论逻辑。
 *   **性能优化:** 微调系统 prompt payload，强制约束输出确定性的 JSON 结构，并确保多轮对话上下文始终收敛在标准窗口限制内。
-*   **GitHub:** [github.com/Golden0Voyager/Trading-Agents-A-Share](https://github.com/Golden0Voyager/Trading-Agents-A-Share)
+*   **GitHub:** [github.com/Golden0Voyager/quant-agents](https://github.com/Golden0Voyager/quant-agents)
 
-### 🔌 自定义微型 MCP 工具 (`garmin_mcp_lite`, `auto_nutrition`, `kimi_code_usage`)
-*   **项目背景:** 针对日常个人健康及开发Telemetry，编写了专用的极简 Model Context Protocol 服务。
-*   **核心工程:** 使用 Python 编写低开销的本地服务，按模型调用需求精准解析特定的运动及膳食遥测数据。
+### 🔌 自定义微型 MCP 工具 (`garmin-mcp-lite`, `auto-nutrition`, `kimi-code-usage`, `sugar-bee`)
+*   **项目背景:** 针对日常个人健康及开发 Telemetry，编写了专用的极简 Model Context Protocol 服务。
+*   **核心工程:** 使用 Python 编写低开销的本地服务，按模型调用需求精准解析特定的运动及膳食遥测数据。[`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) 将 80+ 个佳明 API 工具压缩为 10 个高密度工具；[`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage)（15★，我 star 最高的仓库）通过 CLI + MCP + VS Code 扩展追踪 Kimi 套餐额度；[`sugar-bee`](https://github.com/Golden0Voyager/sugar-bee) 以只读 MCP 查询对外提供家庭健康记录（血糖/血压/体重/用药）。
 *   **Token 策略:** 舍弃了臃肿的通用第三方集成方案，仅提供高度精简的 schema 载荷，有效消除智能体循环调用中的无用 Token 浪费。
 
 ---
 
 ## 📖 前沿学术研究与论文沉淀
 
-我长期维持系统化的机器学习与人工智能架构文献阅读习惯，目前积累的 **144 篇学术论文** 阅读谱系主要归纳为以下五个核心维度：
+我长期维持系统化的机器学习与人工智能架构文献阅读习惯，目前积累的 **143 篇学术论文** 阅读谱系主要归纳为以下五个核心维度：
 
 ### 1. MoE 架构与系统计算效率 (MLA / 架构优化)
 *   *核心研读:* DeepSeek-V2 (Multi-head Latent Attention / KV Cache 潜在投影压缩技术)、DeepSeek-V3 (无辅助损失负载均衡与多 Token 预测目标)、FlashAttention 1 & 2 (基于 IO 感知的注意力机制计算优化)、QLoRA。
