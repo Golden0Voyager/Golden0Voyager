@@ -54,7 +54,7 @@
 
 ## 📂 精选技术项目
 
-### 📈 SmartMoney — A 股量化平台（6 仓协同，2026）
+### 📈 A-Share Quant Stack — A 股量化系统（6 仓协同，2026）
 *   **系统链路:** [`quant-pipeline`](https://github.com/Golden0Voyager/quant-pipeline)（AkShare 数据管线，断点续传+守护进程+终端面板，已超 PR #340）→ [`quant-data`](https://github.com/Golden0Voyager/quant-data)（共享数据中台：720 万+ 行日线、22+ 张核心表）→ [`quant-hunter`](https://github.com/Golden0Voyager/quant-hunter)（全市场选股）→ [`quant-agents`](https://github.com/Golden0Voyager/quant-agents)（LangGraph 多智能体辩论引擎）→ [`quant-dashboard`](https://github.com/Golden0Voyager/quant-dashboard)（战略指挥看板）+ [`quant-lab`](https://github.com/Golden0Voyager/quant-lab)（新闻情感分析）。
 *   **工程纪律:** Container Repo 工作区规范——独立 Git 仓库、worktree 隔离开发、共享 SQLite 中台按生产资产对待（临时库实验、写前备份）、智能体输出强制确定性 JSON Schema。
 
@@ -73,7 +73,7 @@
 *   **GitHub:** [github.com/Golden0Voyager/smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader)
 
 ### 📈 quant-agents（原 Trading-Agents-A-Share，国内 A 股多智能体量化交易辩论平台）
-*   **项目背景:** 针对国内 A 股市场特征，定制并优化了多智能体金融交易决策与辩论框架，现为上方 SmartMoney 系统的辩论引擎。
+*   **项目背景:** 针对国内 A 股市场特征，定制并优化了多智能体金融交易决策与辩论框架，现为上方 A-Share Quant Stack 的辩论引擎。
 *   **核心工程:** 构建了基于 AkShare 的三引擎财经新闻抓取系统，设计了交易员、风控师和策略师之间的多角色自动辩论逻辑。
 *   **性能优化:** 微调系统 prompt payload，强制约束输出确定性的 JSON 结构，并确保多轮对话上下文始终收敛在标准窗口限制内。
 *   **GitHub:** [github.com/Golden0Voyager/quant-agents](https://github.com/Golden0Voyager/quant-agents)
