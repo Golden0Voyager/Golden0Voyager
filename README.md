@@ -36,12 +36,7 @@
     }
   ],
   "url": "https://github.com/Golden0Voyager",
-  "homeLocation": [
-    { "@type": "Place", "name": "Shanghai, China" },
-    { "@type": "Place", "name": "Suzhou, China" },
-    { "@type": "Place", "name": "Jakarta, Indonesia" },
-    { "@type": "Place", "name": "Bali, Indonesia" }
-  ],
+  "homeLocation": { "@type": "Place", "name": "Shanghai, China" },
   "sameAs": [
     "https://x.com/yhn0535",
     "https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME.md",
@@ -57,7 +52,7 @@
 
   [![Alibaba Cloud ACP](https://img.shields.io/badge/Alibaba_Cloud_ACP-Large_Model_Engineer-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white)](https://www.alibabacloud.com/)
   [![MFA Digital Arts](https://img.shields.io/badge/MFA-Digital_Arts_BGSU-6366F1?style=for-the-badge&logo=artstation&logoColor=white)](https://www.bgsu.edu/)
-  ![Location](https://img.shields.io/badge/Location-Shanghai_•_Suzhou_•_Indonesia-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)
+  ![Location](https://img.shields.io/badge/Location-Shanghai-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)
   [![X](https://img.shields.io/badge/X-@yhn0535-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yhn0535)
 
   <p align="center"><b>English</b> | <a href="https://github.com/Golden0Voyager/Golden0Voyager/blob/main/README.zh.md">简体中文</a></p>
@@ -77,10 +72,9 @@
   </p>
 
   <p align="center" style="font-size: 1.1em; max-width: 820px; color: #4B5563; line-height: 1.6;">
-    <strong>I curate exhibitions, then I engineer the agents that run them.</strong>
-    Former exhibition director and Digital Arts MFA who now builds production-grade agent
-    systems: an A-share quant platform, a 22-project automation lab, and custom MCP servers —
-    all developed PR-first, behind strict CI gates.
+    <strong>For most of the last decade I ran exhibitions and built interactive installations. Now I build agent systems:</strong>
+    an A-share quant platform, a 22-project automation lab, and a set of custom MCP servers —
+    developed in public repos, PR by PR, with CI coverage gates on every project.
   </p>
 
   <p align="center">
@@ -92,14 +86,14 @@
   ---
 </div>
 
-## 🌌 The Crossover: Art × AI
+## 🌌 From exhibitions to agents
 
-Applying **curatorial thinking** to agent architecture:
+A few habits from exhibition work carry over directly to building agent systems:
 
-- **Workflow topology is spatial narrative** — multi-agent routing and branching designed like an exhibition floor plan, eliminating redundant loops.
-- **Multi-agent debate is dialogue through juxtaposition** — trader vs. risk analyst, placed side by side to produce a decision neither reaches alone.
-- **Context window is wall space** — finite tokens treated as physical exhibition limits; custom lightweight MCP servers and dense RAG indexes prune noise before it costs tokens.
-- **HAI is curatorial translation** — model internals translated into near-invisible interactions, like the highlight-to-translate flow in [smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader).
+- Planning a visitor's route through a gallery is much like planning how agents hand work to each other: lay out the path explicitly, avoid dead ends, don't make anyone backtrack.
+- Putting unlike works next to each other to start a conversation is also how the quant stack reaches a decision — analyst, trader, and risk agents argue it out before anything is acted on.
+- A gallery has limited wall space, and a context window has limited tokens. My MCP servers are deliberately small: they return only the data that was asked for, instead of dumping a whole API into context.
+- The interactions that work in a museum are the ones visitors barely notice. [smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader) works the same way — translation and chat sit behind a text highlight, not in a sidebar.
 
 ---
 
@@ -109,8 +103,8 @@ Applying **curatorial thinking** to agent architecture:
 |---|---|---|
 | 📈 **A-Share Quant Stack** | A-share data pipeline → multi-agent debate → strategic cockpit, six cooperating repos | `quant-pipeline` alone is past **PR #344**; `quant-agents` carries 5,225 catalogued tests |
 | 🤖 **The `auto_*` lab (22 projects)** | Self-built automations in three layers — office-efficiency mini-apps, news/data pipelines, media generation — coordinated by [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) as an MCP aggregation switchboard | PDF/HTML engines, translation service, teleprompter, news radar, an F1 MCP server… |
-| 🔌 **Custom MCP servers** | Single-purpose, high-density tools instead of trimmed-down general APIs | [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) replaces 80+ Garmin tools with 10; [`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) is my most-starred repo (15★) |
-| 📚 **Reading & health loops** | Tools that close the loop between AI and daily life | EPUB→audiobook & translation, PDF→Obsidian knowledge graph, glucose tracking, marathon coaching |
+| 🔌 **Custom MCP servers** | Small MCP servers, each built for one job instead of wrapping a whole API | [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) replaces 80+ Garmin tools with 10; [`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) is my most-starred repo (15★) |
+| 📚 **Reading & health tools** | Tools I built for my own reading, training, and health tracking | EPUB→audiobook & translation, PDF→Obsidian knowledge graph, glucose tracking, marathon coaching |
 
 **Engineering baseline across the Python fleet:** `uv` · `ruff` · `mypy` · `pytest --cov` with
 per-project coverage gates (mostly ≥85%, up to 95%) · PR + worktree workflow, one file per commit.
@@ -135,7 +129,7 @@ per-project coverage gates (mostly ≥85%, up to 95%) · PR + worktree workflow,
 
 ### 🔌 MCP & Agent Tooling
 
-- [**garmin-mcp-lite**](https://github.com/Golden0Voyager/garmin-mcp-lite) — Lightweight Garmin telemetry MCP: 80+ redundant API tools compressed into 10 high-density context tools (413 tests, 95% coverage gate).
+- [**garmin-mcp-lite**](https://github.com/Golden0Voyager/garmin-mcp-lite) — Garmin telemetry MCP: the official API's 80+ tools condensed into 10 that return only what's needed (413 tests, 95% coverage gate).
 - [**kimi-code-usage**](https://github.com/Golden0Voyager/kimi-code-usage) — Kimi Coding Plan quota tracker: CLI + MCP server + VS Code extension. (15★ — my most-starred public repo.)
 - [**sugar-bee**](https://github.com/Golden0Voyager/sugar-bee) — Family health record (glucose, BP, weight, meds) with read-only MCP query servers; 3,149 catalogued tests at a 95% gate.
 - [**auto-f1**](https://github.com/Golden0Voyager/auto-f1) — Formula 1 MCP server (`auto_*` family): OpenF1 live telemetry + FastF1 historical analysis behind 12+ tools (standings, tire strategy, race control, team radio), plus structured race reports.
@@ -180,16 +174,16 @@ Small, complete tools for daily document and presentation work:
 
 - [**smoothie-reader**](https://github.com/Golden0Voyager/smoothie-reader) — EPUB/PDF reader with instant translation, Edge-TTS, and AI chat hidden behind frictionless highlights.
 - [**knowledge-base**](https://github.com/Golden0Voyager/knowledge-base) — PDF in → bidirectional Obsidian graph + `bge-m3`/Chroma indexing out.
-- [**caixin-downloader**](https://github.com/Golden0Voyager/caixin-downloader) — Subscribed 《财新周刊》 issues packaged into beautifully typeset offline EPUBs.
+- [**caixin-downloader**](https://github.com/Golden0Voyager/caixin-downloader) — Turns subscribed 《财新周刊》 issues into offline EPUBs with the original layout preserved.
 - [**auto-training**](https://github.com/Golden0Voyager/auto-training) — Marathon coach (assessment → periodized plan → shoe rotation → wear simulation), fed by the Garmin and nutrition MCP telemetry above: the quantified-self loop.
 
 ### 🧑‍💻 Agent Harness, Documented
 
-I maintain a private documentation center (~140 notes): bibles and references for
+I keep a private notes base (~140 files) with references for
 **Claude Code, OpenCode, Oh My Pi (OMP), Hermes, Kimi Code, MiMo Code, OpenClaw, Pi**,
-an 8-part teardown of the Anthropic plugin/MCP ecosystem, 24 API/pricing reports across
-15+ model providers, and a judgment-first methodology for autonomous iteration.
-The shared lesson, now baked into every repo: **harnesses are curatorial frames — the model is the artwork, the frame decides what fits.**
+an 8-part breakdown of the Anthropic plugin/MCP ecosystem, 24 API/pricing reports across
+15+ model providers, and a judgment-first way of writing autonomous-iteration prompts.
+One rule falls out of using all of them: keep the context small and the instructions explicit, and most models behave noticeably better.
 
 ---
 
@@ -199,7 +193,7 @@ The shared lesson, now baked into every repo: **harnesses are curatorial frames 
   <summary><strong>🌌 UNKNOWN (未知) — Yin Xiuzhen, ZHI Art Museum (Curator & Executive Director)</strong></summary>
   <ul>
     <li>Three-story interactive installation: real-time global news APIs + visitor facial sentiment mapped to an AI visual generator on a 4-meter LED ring.</li>
-    <li>Daily emotional aggregates triggered high-precision 3D-printed celestial models — fleeting visitor emotion turned into permanent artifacts.</li>
+    <li>Each day's aggregated visitor sentiment was printed as a small 3D celestial model — a physical object visitors could take away as a record of the day.</li>
   </ul>
 </details>
 
@@ -242,7 +236,7 @@ The shared lesson, now baked into every repo: **harnesses are curatorial frames 
 
 * 💬 **GitHub**: [@Golden0Voyager](https://github.com/Golden0Voyager) — PRs welcome; the quant system and `auto_*` lab are the most active areas
 * 🐦 **X / Twitter**: [@yhn0535](https://x.com/yhn0535)
-* 🗺️ **Based between**: Shanghai / Suzhou (China) & Jakarta / Bali (Indonesia) — open to remote, hybrid, or on-site engagements
+* 🗺️ **Based in**: Shanghai, China — open to remote, hybrid, or on-site engagements
 * 📄 **Full CV**: [English](https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME.md) · [中文版](https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME_ZH.md)
 
 ---
