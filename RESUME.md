@@ -74,9 +74,14 @@ Digital artist (MFA) with 8+ years of museum curatorial and exhibition leadershi
 
 ## Experience
 
-**Independent R&D / Freelance — Creative Technologist** | Jan 2025 – Present
+**Independent R&D — Creative Technologist (Self-directed Products & Open Source)** | Jan 2025 – Present
 
-- Independently shipped 30+ public repositories and multiple working products: generative art and interactive web, an AI exhibition data pipeline, an AI full-stack health application, MCP developer tools, and a data dashboard; flagship projects follow PR-driven development with CI test gates.
+- **End-to-end independent delivery**: own the full cycle from problem definition and interaction design to frontend/backend implementation, testing, and deployment; maintained 30+ public repositories since 2025 across generative art and interactive web, AI curatorial data tools, full-stack AI products, and MCP developer tools.
+- **Selected outcomes (all publicly verifiable)**:
+  - **Developer tools**: `garmin-mcp-lite` published on PyPI and listed in the official MCP Registry (36 curated tools / 27 read-only / 100% coverage); `kimi-code-usage` published on both PyPI and the VS Code Marketplace (15★); 4 PRs merged upstream into `can1357/oh-my-pi` (model config, image transports, TTS, ASR).
+  - **AI full-stack & data pipelines**: `sugar-bee` multimodal health product — 1,973 tests passing, 97% coverage, Docker-deployed; `auto-curation` tracking 61 museums and biennales worldwide (incl. MAIIAM, Chiang Mai) — 601 tests, 100% coverage, daily GitHub Actions health checks.
+  - **Interactive & generative art**: `auto-fractal` (WebGL/GLSL real-time fractals + LLM keyframes + ICC output-grade color); `Forest Breath` live audiovisual meditation on GitHub Pages (5 forest scenes, fully procedural audio).
+- **Engineering practice**: flagship projects follow PR-driven development with CI test gates; every outcome above can be verified directly on GitHub / PyPI / Marketplace / live demos (links in Selected Projects).
 
 **Xinyi Art Museum, Beijing — Exhibition Director** | Feb 2024 – Dec 2024
 

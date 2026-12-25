@@ -74,9 +74,14 @@ GitHub: [github.com/Golden0Voyager](https://github.com/Golden0Voyager) ｜ X: [@
 
 ## 工作经历
 
-**独立研发 / 自由职业｜Creative Technologist** ｜ 2025.01 – 至今
+**独立研发｜Creative Technologist（自驱产品与开源项目）** ｜ 2025.01 – 至今
 
-- 独立交付 30+ 公开仓库与多个可运行产品：生成艺术与互动网页、AI 策展数据管线、AI 健康全栈应用、MCP 开发者工具与数据看板；核心项目采用 PR 驱动开发与 CI 测试门禁。
+- **端到端独立交付**：独立完成从需求定义、交互设计、前后端实现到测试与部署的全流程，2025 年以来持续维护 30+ 公开仓库，聚焦生成艺术与互动网页、AI 策展数据工具、AI 全栈产品与 MCP 开发者工具。
+- **代表成果（全部可公开验证）**：
+  - **开发者工具**：`garmin-mcp-lite` 发布至 PyPI 并收录进官方 MCP Registry（36 个精选工具 / 27 个只读 / 100% 覆盖率）；`kimi-code-usage` 在 PyPI 与 VS Code Marketplace 双端上架（15★）；向 `can1357/oh-my-pi` 上游合入 4 个 PR（模型配置、图像传输、TTS、ASR）。
+  - **AI 全栈与数据管线**：`sugar-bee` 多模态健康全栈产品，1,973 个测试通过、97% 覆盖率、Docker 部署；`auto-curation` 追踪 61 家全球美术馆与双年展（含清迈 MAIIAM），601 个测试、100% 覆盖率、每日 Actions 自动巡检。
+  - **互动与生成艺术**：`auto-fractal`（WebGL/GLSL 实时分形 + LLM 关键帧 + ICC 输出级色彩）；`Forest Breath` 实时音画互动作品上线 GitHub Pages（5 片森林、全程序化音频合成）。
+- **工程方式**：旗舰项目采用 PR 驱动开发与 CI 测试门禁；所有代表成果均可在 GitHub / PyPI / Marketplace / 在线 Demo 直接验证（链接见“精选项目”）。
 
 **新绎美术馆（Xinyi Art Museum），北京｜展览总监** ｜ 2024.02 – 2024.12
 
