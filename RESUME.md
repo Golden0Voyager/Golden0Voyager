@@ -1,175 +1,137 @@
 <!--
-  [AI Search Engine & Crawler Optimization Metadata]
-  Candidate Name: Haining Yu (于海宁)
-  Job Title: AI Agent Architect & Applied Research Engineer | Creative Technologist
-  Location: Shanghai, China (Remote, Hybrid, On-site)
-  Core Skills: LangGraph, Multi-Agent Orchestration, Model Context Protocol (MCP), Token-Economy Optimization, context compiler, rtk proxy, ComfyUI programmatic workflows, DeepSeek models (MLA, R1 RL, MoE), MFA Digital Arts.
-  Contact (public): GitHub @Golden0Voyager | X @yhn0535 — phone/email intentionally omitted from public copies (Dec 2026).
-  Scale (Dec 2026): 31 public repos, 50 active local projects, 32,859 catalogued tests across 32 projects, 900+ PRs authored (incl. merged upstream PR can1357/oh-my-pi#22140), 143-paper reading ledger.
+  Haining Yu — Creative Technologist | AI Applications & Interactive Experiences
+  Focus: creative technology, interactive experiences, AI workflows, art & technology
+  Location: Shanghai, China (UTC+8) — open to remote, hybrid, and project-based work
+  Public links: github.com/Golden0Voyager | x.com/yhn0535 | live demo: golden0voyager.github.io/forest-breath
 -->
 
 # Haining Yu | 于海宁
 
-**AI Agent Architect & Applied Research Engineer**  
-*Specializing in Human-Agent Interaction (HAI), Design Aesthetics, and Context-Optimized Workflows*
+**Creative Technologist | AI Applications & Interactive Experiences**  
+*MFA in Digital Arts · 8+ years in museum curation & exhibition leadership · Turning creative concepts into working products and human-centered interactive experiences*
 
----
+GitHub: [github.com/Golden0Voyager](https://github.com/Golden0Voyager) ｜ X: [@yhn0535](https://x.com/yhn0535)  
+Based in Shanghai, China (UTC+8) · Open to remote, hybrid, and project-based work
 
-## 📬 Contact & Information
+## Profile
 
-*   **GitHub:** [github.com/Golden0Voyager](https://github.com/Golden0Voyager)
-*   **X / Twitter:** [@yhn0535](https://x.com/yhn0535)
-*   **Location:** Shanghai, China *(Open to remote, hybrid, and on-site engagements)*
-*   *(Phone and personal email intentionally omitted from public copies — please reach out via GitHub or X.)*
+Digital artist (MFA) with 8+ years of museum curatorial and exhibition leadership experience, including Museum Executive Director and Exhibition Director roles. Since 2025, I have been working independently at the intersection of **generative art and interactive web, AI-powered curatorial data tools, full-stack AI products, and MCP developer tools**: I use agentic coding workflows to take ideas from concept to working, tested, and deployed prototypes or products within days, with CI and test gates on flagship projects.
 
----
+- **Aesthetics & narrative**: Curatorial training taught me to design around visitor flows, attention, and information hierarchy — a lens I now apply to interaction design, agent context budgeting, and tool boundaries.
+- **What I deliver**: from real-time WebGL/GLSL and Web Audio experiences to AI full-stack applications with databases, tests, and deployment, to developer tools published on PyPI, the VS Code Marketplace, and the official MCP Registry.
+- **Publicly verifiable**: 30+ public repositories; every featured project below links to a live repository or demo.
 
-## 🧑‍💻 Professional Summary
+## Selected Projects
 
-AI agent architect with a background in contemporary art curation (MFA, Digital Arts) and eight-plus years leading exhibition and interactive-installation projects. A few habits from that work show up directly in how I design agent systems:
+### 1. auto-fractal — Real-time Generative Art & LLM-driven Keyframe Animation (Public)
+[github.com/Golden0Voyager/auto-fractal](https://github.com/Golden0Voyager/auto-fractal)
 
-- I plan agent routing the way I planned visitor routes through a gallery — explicitly, with no dead ends and no wasted steps.
-- Where a single model tends to rush to an answer, I use structured multi-agent debate instead (for example, a trader agent arguing against a risk agent before a decision is taken).
-- I keep context small on purpose. My MCP servers are narrow and return only the data that was asked for, because long contexts cost money and tend to drag accuracy down.
+- **Real-time rendering**: WebGL / GLSL generative fractal visuals.
+- **Offline fidelity**: Numba / CuPy offline rendering with consistency tests against the real-time path, covering both screen and print/exhibition output.
+- **AI choreography**: LLM-generated keyframe animation timelines, integrating prompt orchestration into the visual pipeline.
+- **Color & engineering**: ICC output-grade color management (sRGB / Display P3 / AdobeRGB); frontend/backend tests and CI.
 
-Since 2024 I have built these systems in public repositories: a six-repo A-share quant stack, a 22-project automation lab, and a set of custom MCP servers — all developed PR by PR behind CI coverage gates.
+### 2. Forest Breath — Real-time Audiovisual Meditation (Live Demo)
+[Live demo](https://golden0voyager.github.io/forest-breath/) ｜ [GitHub](https://github.com/Golden0Voyager/forest-breath)
 
----
+- Fully procedural Three.js + Web Audio experience with no external audio or visual assets: **5 forest scenes, 7 bird calls, 3 breathing rhythms**.
+- Sound and imagery are coupled in real time: canopies sway with the wind, birds fly across when they sing, fireflies glow with crickets.
+- Custom parameter self-check script + Vite build + GitHub Actions CI + GitHub Pages deployment.
 
-## 🛠️ Technical Skills & Tooling
+### 3. auto-curation — AI Exhibition Data Pipeline for Museums & Biennales (Public)
+[github.com/Golden0Voyager/auto-curation](https://github.com/Golden0Voyager/auto-curation)
 
-### 🤖 Agentic Pipelines & Harness Frameworks
-*   **Developer Harnesses:** Daily codebase work with `Claude Code`, `antigravity`, `OpenClaw`, `Hermes`, `OpenCode`, and `Oh My Pi (OMP)` — including a merged upstream contribution to OMP (PR #22140). I keep reference notes on each of them, plus an 8-part breakdown of the Anthropic plugin/MCP ecosystem.
-*   **Token Optimization & Context Compilers:** I route shell output through `rtk` (Rust Token Killer), a transparent proxy that filters redundant terminal output — roughly **80% to 90%** fewer tokens in day-to-day agent work.
-*   **Custom MCP (Model Context Protocol) Integration:** Developing lightweight, single-purpose MCP servers in Python to bypass context-heavy standard tools, saving token window capacity.
-*   **PR-Driven Engineering & CI Gates:** All 50 active local projects developed worktree-isolated, one file per commit, behind `uv` + `ruff` + `mypy` + `pytest --cov` gates (per-project coverage floors, mostly ≥85%, up to 95%). Catalogued scale: 32 projects, 32,859 tests; 900+ PRs authored on GitHub.
+- Tracks exhibitions from **61 museums and biennales worldwide** (including MAIIAM Contemporary Art Museum, Chiang Mai); **6 collection strategies** + multi-provider LLM fallback chain.
+- **Anti-hallucination data governance**: missing fields stay empty, no synthetic data; generates bilingual curatorial statements, concepts, and artist biographies.
+- FastAPI service + ECharts timeline / medium / network visualizations; **601 tests, 100% coverage**, daily GitHub Actions health checks.
 
-### 🎨 Generative Media
-*   **ComfyUI Workflows:** I drive ComfyUI through its API (Flux, SDXL, regional prompting, ControlNet; IP-Adapter in some pipelines) to produce consistent visuals for client work where the look has to stay on-brief.
-*   **Creative Programming:** TouchDesigner (interactive graphics), Processing (generative code), Arduino (physical computing), and advanced frontend styling.
+### 4. sugar-bee — Multimodal AI Full-stack Health Product (Public)
+[github.com/Golden0Voyager/sugar-bee](https://github.com/Golden0Voyager/sugar-bee)
 
-### 💻 Languages & System Architecture
-*   **Core Systems:** Python (RAG indexing, API integration, data engineering), zsh/shell automation, Git.
-*   **Database & RAG:** Custom semantic indexing, chunking optimization, SQLite, vector routing.
+- Multimodal health logging: text / voice / photo / PDF lab reports → structured validation into a database → trend forecasting.
+- Exposes data to AI agents via read-only / write MCP servers; multi-LLM provider fallback; elder-friendly UI.
+- Docker + Nginx deployment; **1,973 tests passing, 97% coverage**.
 
----
+### More Public Projects
 
-## 📂 Selected Projects
+- **[garmin-mcp-lite](https://github.com/Golden0Voyager/garmin-mcp-lite)** — MCP server with 36 curated Garmin tools (27 read-only); published on PyPI and listed in the official MCP Registry; 100% coverage gate.
+- **[kimi-code-usage](https://github.com/Golden0Voyager/kimi-code-usage)** — Kimi plan & usage tracker across CLI + MCP + VS Code extension (15★); published on PyPI and the VS Code Marketplace.
+- **[smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader)** — AI-assisted EPUB reader heavily extending Karpathy's open-source `reader3`: Edge-TTS, translation pipeline, in-place selection interactions; ~7,400 lines of original extensions (2,022 server + 5,378 frontend).
+- **[auto-audiobook](https://github.com/Golden0Voyager/auto-audiobook)** — EPUB / MOBI / PDF → MP3 audiobook pipeline; 252 tests / 94% coverage.
+- **[auto-github](https://github.com/Golden0Voyager/auto-github)** — Daily open-source trend curation pipeline on GitHub Actions; ~340 tests.
+- **[x-digest](https://github.com/Golden0Voyager/x-digest)** — 233 tech KOLs → AI scoring → bilingual briefing auto-distribution.
+- **[auto-html](https://github.com/Golden0Voyager/auto-html)** — Markdown → HTML + AI-generated imagery; 76 tests / 91% coverage.
+- **A-Share Quant Stack (6 cooperating repos, partially public)** — AkShare data pipeline → 7.2M+ daily bars data hub → market screening → LangGraph multi-agent debate engine (built on the open-source TradingAgents) → React/TS + FastAPI/SSE live dashboard; demonstrates planning and delivery of larger data products.
 
-### 📈 A-Share Quant Stack (6 cooperating repos, 2026)
-*   **System:** [`quant-pipeline`](https://github.com/Golden0Voyager/quant-pipeline) (AkShare ingestion, resumable backfills, daemon + terminal cockpit; past PR #344) → [`quant-data`](https://github.com/Golden0Voyager/quant-data) (shared hub: 7.2M+ daily bars, 22+ core tables) → [`quant-hunter`](https://github.com/Golden0Voyager/quant-hunter) (full-market screening) → [`quant-agents`](https://github.com/Golden0Voyager/quant-agents) (LangGraph multi-agent debate) → [`quant-dashboard`](https://github.com/Golden0Voyager/quant-dashboard) (strategic cockpit) + [`quant-lab`](https://github.com/Golden0Voyager/quant-lab) (news sentiment).
-*   **Engineering:** Container-repo monorepo discipline: independent git repos under one workspace standard, isolated worktrees, shared SQLite hub treated as a production asset (temp-DB experiments, backup-before-write), deterministic JSON schemas for agent outputs.
+## Open Source Contributions
 
-### 🤖 Upstream Contribution — oh-my-pi PR #22140 (merged Dec 2026)
-*   **PR:** [`can1357/oh-my-pi#22140` — feat(images): honor `compat.extraBody` in openai-images transports](https://github.com/can1357/oh-my-pi/pull/22140), fixing #22127.
-*   **Change:** Image generation/edit transports now merge the model's `compat.extraBody` so provider-specific parameters (e.g. SenseNova `watermark: false`) are reachable per-model via `models.yml`; narrow compat typing in the catalog, scalar form fields for multipart edits, tests proving edit references stay authoritative.
+**can1357/oh-my-pi** — 4 merged upstream PRs (coding agent tooling):
 
-### 🤖 The `auto_*` Lab (22 projects, three layers)
-*   **Coordination:** [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) is the switchboard — unified registry, shared LLM client, and MCP aggregation gateway for 22 independent single-purpose repos (never a monorepo). MCP-native members (`auto-f1`, `auto-nutrition`) are detailed in the MCP section below.
-*   **Office-efficiency mini-apps (self-built):** Document pipeline — [`auto-pdf`](https://github.com/Golden0Voyager/auto-pdf) (Markdown→PDF engine with folder watching + LAN upload), [`auto-html`](https://github.com/Golden0Voyager/auto-html) (Markdown→HTML + SenseNova imagery), [`auto-lingo`](https://github.com/Golden0Voyager/auto-lingo) (multilingual translation service with OCR/STT/translation memory), [`auto-audiobook`](https://github.com/Golden0Voyager/auto-audiobook) (EPUB/MOBI/PDF→MP3); presentation & ops — [`auto-cue`](https://github.com/Golden0Voyager/auto-cue) (Textream, Swift macOS teleprompter), [`auto-form`](https://github.com/Golden0Voyager/auto-form) (Playwright form automation), [`auto-scrape`](https://github.com/Golden0Voyager/auto-scrape) (modular scraping framework), plus a daily check-in script collection.
-*   **News, data & curation pipelines:** [`auto-curation`](https://github.com/Golden0Voyager/auto-curation) (global exhibition data pipeline), [`auto-horizon`](https://github.com/Golden0Voyager/auto-horizon) (AI news radar customized from upstream Horizon, with MCP entry point), [`auto-github`](https://github.com/Golden0Voyager/auto-github) (GitHub trend curation via Actions), [`x-digest`](https://github.com/Golden0Voyager/x-digest) (200+ KOLs → 5-minute brief).
-*   **Media generation & creative experiments:** [`autoclip` (maintained fork)](https://github.com/Golden0Voyager/autoclip) (AI video clipping, fork of `zhouxiaoka/autoclip`, MCP server entry), [`auto-motion`](https://github.com/Golden0Voyager/auto-motion) (Agnes image/video scaffold), [`auto-fractal`](https://github.com/Golden0Voyager/auto-fractal) (《溯源与异化》 generative art), [`auto-animation`](https://github.com/Golden0Voyager/auto-animation) (18 web-animation experiences), plus local `auto_watermark` / `auto_cad` engines. Health side: [`auto-training`](https://github.com/Golden0Voyager/auto-training) (marathon coach) rides on Garmin/nutrition MCP telemetry.
-*   **Pattern:** Each `auto_*` tool is a complete loop (ingest → transform → deliver) with its own CI gate.
+- [#22140](https://github.com/can1357/oh-my-pi/pull/22140): support model-level `compat.extraBody` in image generation/edit transports and lock in edit-reference precedence.
+- [#22533](https://github.com/can1357/oh-my-pi/pull/22533): model blocklist / disabled models configuration (disabledModels).
+- [#22940](https://github.com/can1357/oh-my-pi/pull/22940): Xiaomi TTS integration.
+- [#23234](https://github.com/can1357/oh-my-pi/pull/23234): Xiaomi ASR integration.
 
-### 📖 smoothie-reader (AI-Assisted EPUB Reader & Zero-Friction UX)
-*   **Context:** One of my earliest personal tools, built when LLMs had weak spatial awareness and high latency.
-*   **Core Engineering:** Integrated `Edge-TTS` for natural audio synthesis, customized translation pipelines, and clean epub formatting.
-*   **Interaction design:** No chat sidebar. Translation and chat sit behind a text highlight — select text, get help right there. A few small details and easter eggs reward exploring, without adding visible clutter.
-*   **GitHub:** [github.com/Golden0Voyager/smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader)
+## Experience
 
-### 📈 quant-agents (formerly Trading-Agents-A-Share — Domestic A-Share Multi-Agent Quantitative Platform)
-*   **Context:** Forked and customized multi-agent trading debate frameworks for the specific nuances of the Chinese A-share market; now the debate engine inside the A-Share Quant Stack above.
-*   **Core Engineering:** Structured three-engine financial news scrapers (AkShare integrations) and designed automated debate protocols between multiple LLM personas (Trader, Risk Analyst, Strategist).
-*   **Optimization:** Tailored system prompts to output deterministic JSON schemas, keeping prompt payloads strictly within standard context limits.
-*   **GitHub:** [github.com/Golden0Voyager/quant-agents](https://github.com/Golden0Voyager/quant-agents)
+**Independent R&D / Freelance — Creative Technologist** | Jan 2025 – Present
 
-### 🔌 Custom Micro MCPs (`garmin-mcp-lite`, `auto-nutrition`, `kimi-code-usage`, `sugar-bee`, `auto-f1`, `auto-hub`)
-*   **Context:** Designed custom Model Context Protocol tools for personal life-logging and telemetry without the overhead of heavy commercial API schemas.
-*   **Core Engineering:** Wrote highly compact Python servers that parse specific telemetry data structures and feed them into the model context only when requested. [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) compresses 80+ Garmin API tools into 10 high-density ones; [`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) (15★, my most-starred repo) tracks Kimi plan quota via CLI + MCP + VS Code extension; [`sugar-bee`](https://github.com/Golden0Voyager/sugar-bee) exposes family health records (glucose/BP/weight/meds) as read-only MCP queries; [`auto-f1`](https://github.com/Golden0Voyager/auto-f1) serves Formula 1 live+historical telemetry (OpenF1/FastF1, 12+ tools) to agents, and [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) aggregates the `auto_*` family's MCP entry points behind one gateway.
-*   **Token Strategy:** Replaced bulky standard integrations with minimal payload tools, reducing context usage and eliminating token waste during continuous agent loops.
+- Independently shipped 30+ public repositories and multiple working products: generative art and interactive web, an AI exhibition data pipeline, an AI full-stack health application, MCP developer tools, and a data dashboard; flagship projects follow PR-driven development with CI test gates.
 
----
+**Xinyi Art Museum, Beijing — Exhibition Director** | Feb 2024 – Dec 2024
 
-## 📖 Academic Literature & Research Ledger
+- Directed exhibition scheduling and narrative across 14 galleries; defined project scope and led a 10-person curatorial and execution team.
+- Led the design and deployment of a local RAG-based intelligent search system for art research materials, improving literature organization, comparative scholarship, and Chinese–English translation workflows.
+- Worked closely with international curator Fumio Nanjo to deliver the inaugural Xinyi International Biennale, coordinating technical requirements for hundreds of international artists.
 
-I maintain a structured study of Machine Learning and AI architecture research. My current reading ledger comprises **143 academic papers** across five core pillars:
+**Huolixite Art Studio (火栗喜特), Shanghai — Founder & Brand Strategy Director** | Jan 2022 – Jan 2024
 
-### 1. MoE Architecture & System Efficiency (MLA / Model Optimization)
-*   *Key Readings:* DeepSeek-V2 (Multi-head Latent Attention / KV Cache compression), DeepSeek-V3 (Auxiliary-loss-free load balancing), FlashAttention 1 & 2 (IO-aware exact attention), QLoRA.
-*   *Why they matter here:* KV-cache limits are the practical reason I keep agent contexts short and split long jobs across parallel calls instead of one giant prompt.
+- Focused on physical storytelling and digital interaction touchpoints for premium brand and museum spaces; representative projects include "Rehearsal and Rewrite" Pavilion for Deqing Cultural Tourism & Moganshan International Design Exhibition, Beijing Sound Art Museum (spatial circulation and collection interaction content), and Poly Expo Tianyue, Shanghai (spatial art installation coordination).
+- Served as Art Consultant Director at ARTiSTORY: conceived immersive Location-Based Entertainment experiences based on global art IP including the British Museum and the Louvre.
 
-### 2. Reinforcement Learning & Test-Time Compute (Reasoning Models)
-*   *Key Readings:* DeepSeek-R1 (Incentivizing reasoning behaviors via RL without SFT), DeepSeek-Prover-V1.5 (Theorem proving in Lean 4 via RMaxTS MCTS variant), DPO (Direct Preference Optimization), PRO.
-*   *Why they matter here:* Tree-search ideas from theorem proving inform how my coding agents retry, branch, and verify steps instead of answering once and moving on.
+**ZHI Art Museum (Fantasia Holdings), Chengdu / Shanghai — Curator & Executive Director** | Jan 2018 – Nov 2021
 
-### 3. World Models & Generative Simulation
-*   *Key Readings:* World Models (Ha & Schmidhuber 2018), GAIA-1 (Generative World Model for Autonomous Driving), DriveDreamer4D (4D Driving Scene Representation), SIMA 2 (Gemini-powered AI Agent for 3D Virtual Worlds), HY-World 2.0.
-*   *Why they matter here:* World-model papers explain why generated scenes fall apart physically — useful background when I need 3D-consistent output from a generation pipeline.
+- Oversaw museum exhibition planning (3–4 major academic exhibitions per year) and operational budgets; reported to the museum director and group CEO; managed an 8-person cross-functional team.
+- Independently led Yin Xiuzhen's large-scale mixed-media installation *Unknown*: built and managed the interaction pipeline from live external API sentiment streams → real-time artistic rendering → daily high-precision 3D-printed models.
+- Curated *Growth*, an international BioArt exhibition bringing cutting-edge laboratory bio-telemetry data into digital presentation; launched the "ZHI·ZAO" art lifestyle brand.
 
-### 4. AI for Science & Automated Scientific Discovery
-*   *Key Readings:* AlphaFold 2 & AlphaFold 3 (Biomolecular structure prediction), Boltz-1, GNoME (Scaling deep learning for materials discovery), GraphCast (GNN weather forecasting), The AI Scientist-v2 (Agentic tree search for automated paper writing).
-*   *Why they matter here:* The AI Scientist loop (propose, test, keep what works) is a template I borrow for local research automation and regression testing.
+**Shanghai Hanyuan Culture, Shanghai — Senior Curatorial Manager** | Sep 2016 – Jan 2018
 
-### 5. Multimodal Alignment & Computer Vision Baselines
-*   *Key Readings:* CLIP (Radford et al.), ViT (Dosovitskiy et al.), Swin Transformer (Shifted windows), ViLT (Minimal multimodal VLP), Janus-Pro (Unified multimodal understanding and generation).
-*   *Why they matter here:* Alignment work like CLIP and ViT is the background behind how I set prompt weights and regional controls in generation pipelines.
+- Coordinated university–industry partnerships and large public exhibitions; led concept development, budget management, and multi-stakeholder liaison for Tongji University's 110th Anniversary History Museum exhibition.
 
----
+**Shanghai Yuangu Culture Media, Shanghai — Project Manager / Curatorial Assistant** | Sep 2015 – Sep 2016
 
-## 💼 Professional Experience
+- Managed international touring exhibitions including Picasso, Andy Warhol, and Egyptian Antiquities: international art logistics, customs clearance and inspection, and academic outline writing.
+- Organized and guided a digital team to develop and deploy an immersive art VR experience built on Samsung Gear VR at the exhibition venue.
 
-### 新绎美术馆 (Xinyi Art Museum), Beijing  
-**Exhibition Director (展览总监)**  
-*2024.02 - 2024.12*
-*   **Portfolio Management:** Directed the scheduling, layout, and narrative strategies across 14 distinct exhibition galleries. Managed an on-site execution team of 10 people.
-*   **AI Workflow Integration:** Initiated and deployed a local RAG (Retrieval-Augmented Generation) indexing system over internal historical databases to accelerate translation verification, cross-cultural documentation, and curatorial research, reducing administrative document turnaround.
-*   **International Coordination:** Collaborated with international curators (including Fumio Nanjo) for the 1st Xinyi International Biennale, handling coordinate frameworks for hundreds of artists globally.
+## Education
 
-### 火栗喜特 Art Studio, Shanghai  
-**Founder & Brand/Planning Director**  
-*2022.01 - 2024.01*
-*   **Interactive Spatial Design:** Designed physical space narratives and digital interactive touchpoints for premium brands.
-*   **Key Projects:**
-    *   *Deqing Tourism Geography & Humanities Pavillion* (Curation & interactive design).
-    *   *Beijing Sound Art Museum* (Exhibition spatial planning & collection structure design).
-    *   *Poly Real Estate (Expo Mansion)* (Brand strategy & programmatic spatial curation).
-    *   *ARTiSTORY (Art Director)* (Conceptualized Location-Based Entertainment experiences leveraging globally licensed museum IP).
+**Bowling Green State University, Ohio, USA — MFA in Digital Arts** | Aug 2012 – May 2014
 
-### 花样年·知美术馆 (ZHI Art Museum), Chengdu/Shanghai  
-**Curator & Executive Director (策展人 & 执行馆长)**  
-*2018.01 - 2021.11*
-*   **Operations & Academic Curation:** Directed museum operations, budget modeling, and exhibition schedules (3-4 major exhibits annually) under the academic board. Managed a multidisciplinary team of 8.
-*   **Art & Technology Exploration:** Curated Yin Xiuzhen’s large-scale installation exhibition *Unknown (未知)*, coordinating the pipeline of real-time API sentiment capture, real-time data visualizers, and daily high-precision 3D printing outputs.
-*   **Bio-Art & Digital Exhibits:** Directed the international bio-art exhibition *Growth (生长)*, blending digital media with laboratory telemetry. Established the museum's "ZHI-MADE" design branding.
+- GPA 3.96/4.00; full tuition scholarship for two consecutive years; 2014 nominee, Outstanding Independent Studio Artist Award; member of Golden Key International Honour Society.
+- Graduate Assistant for two years: computer lab equipment management and design course teaching.
 
-### 上海瀚源文化 (Shanghai Hanyuan Culture), Shanghai  
-**Senior Curation Manager**  
-*2016.09 - 2018.01*
-*   Coordinated university calibration projects, including the Tongji University 110th Anniversary Exhibition. Managed institutional stakeholders, budgets, and public relations.
+**Shandong University of Arts, China — BA in Digital Media** | Sep 2007 – Jul 2011
 
-### 上海源谷文化传媒 (Shanghai Yuangu Culture Media), Shanghai  
-**Project Manager / Curator Assistant**  
-*2015.09 - 2016.09*
-*   Managed logistics, customs clearance, and legal documentation for international blockbuster exhibitions (Picasso, Andy Warhol, and Egyptian antiquities).
-*   **Digital Innovation:** Coordinated the engineering team to design and deploy early VR interactive viewing setups (Samsung Gear VR integration) for exhibition spaces.
+- 2011 National Scholarship; Outstanding Graduate of Shandong Province; First Prize, Shandong University of Arts Outstanding Student Works Exhibition.
 
----
+## Solo Exhibitions
 
-## 🎓 Education
+- **2015** — *映像誌·荒城迹忆* (solo exhibition), Yantai City Art Museum, Yantai, China
+- **2014** — *DILEMMA (限境)*, Digital Media Art Solo Exhibition, Dorothy Uber Bryan Gallery, Ohio, USA
 
-### 🇺🇸 Bowling Green State University, Ohio, USA  
-**MFA in Digital Arts** | *2012.08 - 2014.05*
-*   **GPA:** 3.96/4.00
-*   **Honors:** Two-year full tuition scholarship | Nominated for the 2014 Distinguished Studio Arts Award | Member of the Golden Key International Honour Society.
-*   **Assistantship:** Two years of Graduate Assistant teaching and lab operations.
+## Skills & Tools
 
-### 🇨🇳 山东艺术学院 (Shandong University of Arts), China  
-**BA in Digital & Multimedia** | *2007.09 - 2011.07*
-*   **Honors:** 2011 National Scholarship Recipient | Shandong Provincial Outstanding Graduate | Winner of the Excellence Art Exhibition Award.
+- **Creative coding & interaction**: Three.js / WebGL / GLSL, Web Audio, TouchDesigner, Processing, Arduino, HTML / CSS / JavaScript / TypeScript.
+- **Generative media**: ComfyUI (Flux / SDXL / ControlNet / IP-Adapter, API-driven).
+- **AI & engineering**: Python (FastAPI, LangGraph, pytest), custom MCP servers, RAG / semantic search, SQLite, multi-provider LLM orchestration & fallback, Docker / Nginx, Git / GitHub Actions CI.
+- **Agentic coding workflow**: Claude Code, Oh My Pi, OpenCode, etc.; rtk (Rust Token Killer) transparent proxy to filter redundant command output — ~80–90% fewer command-output tokens in my own measurements.
+- **Languages**: Mandarin Chinese (native); English (working proficiency — full-scholarship MFA in the U.S., long-term international curatorial collaborations).
 
----
+## Research & Knowledge Management
 
-## 🎨 Creative Portfolios & Solo Exhibitions
+I maintain a public ML / AI reading ledger (`papers.csv`, 143 papers). Notes that directly shape my engineering decisions:
 
-*   **Solo Exhibition (2015):** *Imagery Records-The Memorial City (映像誌·荒城迹忆)*, Yantai Urban Art Museum, China.
-*   **Solo MFA Exhibition (2014):** *DILEMMA (限境)*, Dorothy Uber Bryan Gallery, Ohio, USA.
+- DeepSeek-V2 MLA / FlashAttention → context-budget thinking: keep tools narrow, return data on demand, split long tasks into parallel calls.
+- DeepSeek-R1 / tree-search reasoning → designing agent retries, branching, and verification steps.
+- CLIP / ViT multimodal alignment → prompt weighting and regional control in generative pipelines.
