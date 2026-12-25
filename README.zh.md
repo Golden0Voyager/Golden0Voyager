@@ -1,7 +1,8 @@
 <!--
   HI HAINING!
-  这是 GitHub 个人主页 README（英文版 README.md）的简体中文全文镜像，2026-12 创建。
+  这是 GitHub 个人主页 README（英文版 README.md）的简体中文全文镜像，2026-12 更新。
   GitHub 个人主页只渲染 README.md，本文件通过英文版顶部的语言切换链接进入。
+  定位：Creative Technologist｜AI 应用与互动体验工程师
   联系方式策略（2026-12）：公开版不放电话与个人邮箱，只留 GitHub 与 X(@yhn0535)。
 -->
 
@@ -11,7 +12,7 @@
   "@type": "Person",
   "name": "Haining Yu (于海宁)",
   "alternateName": "Golden0Voyager",
-  "jobTitle": "AI Agent Architect & Creative Technologist",
+  "jobTitle": "Creative Technologist | AI Applications & Interactive Experiences",
   "alumniOf": {
     "@type": "EducationalOrganization",
     "name": "Bowling Green State University",
@@ -19,12 +20,12 @@
     "award": "Distinguished Studio Arts Award Nominee"
   },
   "knowsAbout": [
+    "Generative Art", "Creative Coding", "Three.js / WebGL / GLSL", "Web Audio", "Interactive Installations",
     "AI Agents", "Multi-Agent Systems", "LangGraph Orchestration", "Retrieval-Augmented Generation (RAG)",
-    "Model Context Protocol (MCP) Server Development", "Agent Harness Engineering (Claude Code, OpenCode, Oh My Pi, Hermes)",
+    "Model Context Protocol (MCP) Server Development", "Agentic Coding Workflows (Claude Code, OpenCode, Oh My Pi)",
     "Token Economy", "Context Optimization", "PR-Driven Development with CI Gates",
-    "Quantitative Trading Systems (A-Share)", "Python", "FastAPI", "uv / ruff / mypy / pytest",
-    "TouchDesigner", "ComfyUI Generative Media", "Creative Coding", "Art Curation",
-    "Product Management", "Alibaba Cloud ACP (Large Model Senior Engineer)"
+    "Python", "FastAPI", "React / TypeScript", "ComfyUI Generative Media", "TouchDesigner",
+    "Art Curation", "Museum Exhibition Management", "Alibaba Cloud ACP (Large Model Senior Engineer)"
   ],
   "certification": [
     {
@@ -36,6 +37,7 @@
   "homeLocation": { "@type": "Place", "name": "Shanghai, China" },
   "sameAs": [
     "https://x.com/yhn0535",
+    "https://golden0voyager.github.io/forest-breath/",
     "https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME.md",
     "https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME_ZH.md"
   ]
@@ -45,12 +47,13 @@
 <div align="center">
 
   # 于海宁 | HAINING YU
-  ### **创意技术专家 • AI Agent 架构师 • 当代艺术策展人**
+  ### **Creative Technologist • AI 应用与互动体验工程师**
 
   [![Alibaba Cloud ACP](https://img.shields.io/badge/Alibaba_Cloud_ACP-Large_Model_Engineer-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white)](https://www.alibabacloud.com/)
   [![MFA Digital Arts](https://img.shields.io/badge/MFA-Digital_Arts_BGSU-6366F1?style=for-the-badge&logo=artstation&logoColor=white)](https://www.bgsu.edu/)
   ![Location](https://img.shields.io/badge/Location-Shanghai-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)
   [![X](https://img.shields.io/badge/X-@yhn0535-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yhn0535)
+  [![Forest Breath Live Demo](https://img.shields.io/badge/🌲_Forest_Breath-在线体验-16A34A?style=for-the-badge)](https://golden0voyager.github.io/forest-breath/)
 
   <p align="center"><a href="https://github.com/Golden0Voyager/Golden0Voyager/blob/main/README.md">English</a> | <b>简体中文</b></p>
 
@@ -69,28 +72,27 @@
   </p>
 
   <p align="center" style="font-size: 1.1em; max-width: 820px; color: #4B5563; line-height: 1.6;">
-    <strong>过去十年里我大部分时间在做展览和互动装置，现在在做智能体系统：</strong>
-    一个 A 股量化平台、22 个项目的自动化实验室、一组定制 MCP 服务器——
-    全部在公开仓库里一个 PR 一个 PR 地开发，每个项目都带 CI 覆盖率门禁。
+    <strong>Creative Technologist，数字艺术 MFA，8 年以上美术馆策展与展览管理经验。</strong>
+    2025 年起独立研发，专注生成艺术与互动网页、AI 策展数据工具、AI 全栈产品与 MCP 开发者工具——
+    习惯用 agentic coding 工作流，把概念做成可运行、经过测试并上线的产品。
   </p>
 
   <p align="center">
-    <sub><b>31</b> 个公开仓库 &nbsp;·&nbsp; <b>50</b> 个活跃本地项目 &nbsp;·&nbsp;
-    <b>32,859</b> 个目录测试（32 个项目） &nbsp;·&nbsp; <b>900+</b> 个 PR &nbsp;·&nbsp;
-    <b>143</b> 篇论文阅读账本</sub>
+    <sub><b>4</b> 个旗舰公开项目 &nbsp;·&nbsp; <b>36</b> 工具 MCP 服务上线 PyPI 与官方 MCP Registry &nbsp;·&nbsp;
+    <b>4</b> 个上游合入 PR（oh-my-pi） &nbsp;·&nbsp; <b>143</b> 篇论文阅读账本</sub>
   </p>
 
   ---
 </div>
 
-## 🌌 从展览到智能体
+## 🎨 从展览到创意技术
 
-展览工作里养成的几个习惯，直接用在了智能体开发上：
+展览工作里养成的几个习惯，直接用在创意技术实践里：
 
-- 规划观众在展场里的路线，和规划 Agent 之间如何交接任务很像——路径要画清楚，不要有死胡同，也不要让人白跑回头路。
-- 把两件不相干的作品并排放在一起，让它们"对话"，和量化栈里让分析师、交易员、风控先吵一架再做决定，是同一个套路。
-- 展墙空间有限，上下文窗口的 Token 也有限。我的 MCP 服务器刻意做得很小：只返回被问到的数据，不把整个 API 倒进上下文。
-- 博物馆里好用的互动，观众往往感觉不到它在工作。[smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader) 也是这样——翻译和对话藏在文本高亮之后，不用开侧边栏。
+- **规划观众的看展动线**让我习惯从人流、注意力和"死胡同"去想问题——这套视角现在用于互动体验设计，也用于设计 Agent 之间如何交接任务。
+- **把两件不相干的作品并排放在一起，让它们"对话"**，和量化栈里让分析师、交易员、风控先吵一架再做决定，是同一个套路。
+- **展墙空间有限，上下文窗口的 Token 也有限。** 我的 MCP 服务器刻意做得很小：只返回被问到的数据，不把整个 API 倒进上下文。
+- **博物馆里好用的互动，观众往往感觉不到它在工作。** [Forest Breath 林间静听](https://golden0voyager.github.io/forest-breath/) 让声音与画面一起呼吸；[smoothie-reader](https://github.com/Golden0Voyager/smoothie-reader) 把翻译和对话藏在文本高亮之后，不用开侧边栏。
 
 ---
 
@@ -98,81 +100,61 @@
 
 | 支柱 | 内容 | 证据 |
 |---|---|---|
-| 📈 **A-Share Quant Stack** | A 股数据管线 → 多智能体辩论 → 战略指挥舱，六仓协同 | `quant-pipeline` 单仓已超 **PR #344**；`quant-agents` 有 5,225 个目录测试 |
-| 🤖 **`auto_*` 实验室（22 个项目）** | 三层自研自动化——办公效率小应用、资讯/数据管线、媒体生成——由 [`auto-hub`](https://github.com/Golden0Voyager/auto-hub) 作为 MCP 聚合开关板统一协调 | PDF/HTML 引擎、翻译服务、提词器、新闻雷达、一个 F1 MCP 服务器… |
-| 🔌 **定制 MCP 服务器** | 每个只做一件事的小型 MCP 服务器，不去包整个 API | [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite) 把 80+ 个佳明工具压成 10 个；[`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage) 是我 star 最高的仓库（15★） |
-| 📚 **阅读与健康工具** | 我给自己的阅读、训练和健康记录做的工具 | EPUB→有声书与翻译、PDF→Obsidian 知识图谱、血糖记录、马拉松教练 |
+| 🎨 **生成艺术与互动体验** | 实时视觉、程序化声音与 AI 驱动的动画 | [`auto-fractal`](https://github.com/Golden0Voyager/auto-fractal)——WebGL/GLSL + Numba/CuPy 一致性测试 + LLM 关键帧 + ICC 色彩；[`Forest Breath`](https://golden0voyager.github.io/forest-breath/)——Three.js + Web Audio 在线 Demo，无外部素材 |
+| 🖼️ **AI × 策展与数据** | 把策展工作做成数据工程 | [`auto-curation`](https://github.com/Golden0Voyager/auto-curation)——61 家全球美术馆与双年展（含清迈 MAIIAM）、6 种采集策略、601 个测试 / 100% 覆盖率 |
+| 🧬 **AI 全栈产品** | 多模态录入 → 结构化数据 → 趋势预测 → Agent 接口 | [`sugar-bee`](https://github.com/Golden0Voyager/sugar-bee)——1,973 个测试 / 97% 覆盖率，Docker + Nginx，MCP 服务 |
+| 🔌 **MCP 与开发者工具** | 克制、专注地只给 Agent 它需要的数据 | [`garmin-mcp-lite`](https://github.com/Golden0Voyager/garmin-mcp-lite)——36 个工具（27 个只读），PyPI + MCP Registry，100% 覆盖率门禁；[`kimi-code-usage`](https://github.com/Golden0Voyager/kimi-code-usage)——15★，PyPI + VS Code Marketplace |
 
-**Python 舰队统一工程基线：** `uv` · `ruff` · `mypy` · `pytest --cov`，各项目覆盖率门禁
-（多为 ≥85%，最高 95%）· PR + worktree 工作流，一文件一 commit。
+**旗舰项目的工程基线：** PR 驱动开发 + CI 测试门禁——`uv` · `ruff` · `mypy` · `pytest --cov`；`auto-curation` 601 个测试 / 100% 覆盖率，`sugar-bee` 1,973 个测试 / 97% 覆盖率，`garmin-mcp-lite` 100% 覆盖率门禁。
 
 ---
 
-## 🧪 精选工作
+## ✨ 精选作品
 
-### 📈 A-Share Quant Stack（6 个仓库）
+### 🎨 生成艺术与互动体验
 
-- [**quant-pipeline**](https://github.com/Golden0Voyager/quant-pipeline)——AkShare 数据摄入（断点续传、守护模式、终端指挥舱）；生产修复仍在每周合入（CFTC/腾讯云部署、限流守卫）。
-- [**quant-data**](https://github.com/Golden0Voyager/quant-data)——共享数据中台：720 万+ 行日线、22+ 张核心表支撑整个系统。
-- [**quant-hunter**](https://github.com/Golden0Voyager/quant-hunter)——全市场选股：技术形态、基本面、资金流、筹码分布 + LLM 分析。
-- [**quant-agents**](https://github.com/Golden0Voyager/quant-agents)——LangGraph 多智能体辩论（分析师/交易员/风控/组合管理），为 A 股产出确定性、Schema 约束的决策。
-- [**quant-dashboard**](https://github.com/Golden0Voyager/quant-dashboard)——只读战略指挥舱（Polars 直查 `quant_core.db`），可穿透到智能体研判细节。
-- [**quant-lab**](https://github.com/Golden0Voyager/quant-lab)——在同一批数据流上做新闻抽取与 LLM 情感打分。
+- [**auto-fractal**](https://github.com/Golden0Voyager/auto-fractal)——《溯源与异化》生成艺术：WebGL/GLSL 实时分形渲染；Numba/CuPy 离线高保真渲染，并与实时结果做一致性测试；LLM 生成关键帧动画时间线；ICC 输出级色彩管理（sRGB / Display P3 / AdobeRGB）。
+- [**Forest Breath 林间静听**](https://github.com/Golden0Voyager/forest-breath)（[在线体验](https://golden0voyager.github.io/forest-breath/)）——Three.js + Web Audio 实时音画冥想，全程序化生成、无外部音画素材：5 片森林场景、7 种鸟鸣、3 种呼吸节律；声音与画面实时耦合。带 CI 与 GitHub Pages 部署。
 
-### 🤖 上游贡献：[`can1357/oh-my-pi` PR #22140](https://github.com/can1357/oh-my-pi/pull/22140)——2026 年 12 月已合入
+### 🖼️ AI × 策展与数据
 
-> **feat(images): honor `compat.extraBody` in openai-images transports**
-> 图片生成/编辑传输层开始合并模型的 `compat.extraBody`（chat 传输层已有的同一开关），让 SenseNova 的 `watermark: false` 等供应商专属参数可通过 `models.yml` 按模型配置。修复 #22127，经维护者审查后合入 `main`。
+- [**auto-curation**](https://github.com/Golden0Voyager/auto-curation)——追踪 61 家全球美术馆与双年展（含清迈 MAIIAM 当代艺术博物馆）的 AI 展览数据管线：6 种采集策略、多供应商 LLM 降级链、反幻觉数据治理（缺失字段留空、不做合成数据）、中英双语策展文案、FastAPI + ECharts 可视化、601 个测试 / 100% 覆盖率、GitHub Actions 每日健康检查。
+- [**auto-github**](https://github.com/Golden0Voyager/auto-github)——GitHub Actions 每日开源趋势策展管线，约 340 个测试。
+- [**x-digest**](https://github.com/Golden0Voyager/x-digest)——233 位科技 KOL → AI 评分 → 中英双语简报自动分发。
+- **A-Share Quant Stack**（6 仓协同，部分公开）——AkShare 数据管线 → 720 万+ 行日线 / 22+ 张核心表 → 全市场选股 → LangGraph 多智能体辩论引擎（基于开源 TradingAgents 二次开发）→ React/TS + ECharts + FastAPI/SSE 实时看板。[`quant-lab`](https://github.com/Golden0Voyager/quant-lab) 已公开，其余仓库暂未开放。
 
-### 🔌 MCP 与智能体工具
+### 🧬 AI 全栈产品
 
-- [**garmin-mcp-lite**](https://github.com/Golden0Voyager/garmin-mcp-lite)——佳明遥测 MCP：官方 API 的 80+ 个工具收成 10 个，只返回需要的字段（413 个测试，95% 覆盖率门禁）。
-- [**kimi-code-usage**](https://github.com/Golden0Voyager/kimi-code-usage)——Kimi Coding Plan 额度追踪：CLI + MCP 服务器 + VS Code 扩展。（15★——我 star 最高的公开仓库。）
-- [**sugar-bee**](https://github.com/Golden0Voyager/sugar-bee)——家庭健康记录（血糖/血压/体重/用药），只读 MCP 查询服务器；3,149 个目录测试、95% 门禁。
-- [**auto-f1**](https://github.com/Golden0Voyager/auto-f1)——F1 MCP 服务器（`auto_*` 家族）：OpenF1 实时遥测 + FastF1 历史分析，12+ 工具（积分榜、轮胎策略、比赛控制、车队无线电），附结构化赛事报告。
-- [**auto-nutrition**](https://github.com/Golden0Voyager/auto-nutrition)——营养 MCP 服务器（`auto_*` 家族）：对接 MyFitnessPal + USDA 解析记录膳食与身体指标，服务运动员表现追踪。
-- [**auto-hub**](https://github.com/Golden0Voyager/auto-hub)——`auto_*` 全家族的 MCP 聚合网关 + 项目注册表：统一 MCP 入口与共享 LLM 客户端，但不合并仓库（"开关板，不是合并器"）。
+- [**sugar-bee 蜜蜂健康**](https://github.com/Golden0Voyager/sugar-bee)——多模态健康产品：文字 / 语音 / 照片 / PDF 化验单 → 校验落库 → 趋势预测；通过只读 / 写入 MCP 服务把数据开放给 Agent；多 LLM 供应商降级；适老化界面；Docker + Nginx 部署；1,973 个测试通过、97% 覆盖率。
+
+### 🔌 MCP 与开发者工具
+
+- [**garmin-mcp-lite**](https://github.com/Golden0Voyager/garmin-mcp-lite)——佳明遥测 MCP 服务：36 个精选工具（27 个只读），只返回被问到的数据；发布至 PyPI 并收录进官方 MCP Registry；100% 覆盖率门禁。
+- [**kimi-code-usage**](https://github.com/Golden0Voyager/kimi-code-usage)——Kimi Coding Plan 额度追踪：CLI + MCP 服务器 + VS Code 扩展三端一体（15★）；PyPI 与 VS Code Marketplace 双上架。
+- [**auto-f1**](https://github.com/Golden0Voyager/auto-f1)——F1 MCP 服务器：OpenF1 实时遥测 + FastF1 历史分析，12+ 工具（积分榜、轮胎策略、比赛控制、车队无线电）。
+- [**auto-nutrition**](https://github.com/Golden0Voyager/auto-nutrition)——营养 MCP 服务器：对接 MyFitnessPal + USDA 解析记录膳食与身体指标。
+- [**auto-hub**](https://github.com/Golden0Voyager/auto-hub)——`auto_*` 家族的统一项目注册表与共享 LLM 客户端：是开关板，不是合并器。
 - [**mimo-free-api-mcp-continued**](https://github.com/Golden0Voyager/mimo-free-api-mcp-continued)——基于小米 MiMo 网页面的 OpenAI 兼容网关 + MCP。
-- [**model-scout**](https://github.com/Golden0Voyager/model-scout)——LLM 端点合成事务可观测性：延迟、漂移、可用性。
-- [**travel-menu-bot**](https://github.com/Golden0Voyager/travel-menu-bot)——WhatsApp + Gemini 菜单翻译与过敏原研判机器人（旅行场景）。
-- [**Agent-Reach**（维护 fork）](https://github.com/Golden0Voyager/Agent-Reach)——一条 CLI 读遍并搜索 Twitter、Reddit、YouTube、Bilibili、小红书，零 API 费用。
+- [**model-scout**](https://github.com/Golden0Voyager/model-scout)——LLM 端点可观测性：延迟、漂移与可用性。
 
-### 🤖 `auto_*` 实验室（22 个项目）
+### 📚 更多公开项目
 
-22 个独立仓库，一类重复任务一个自动化工具。[`auto-hub`](https://github.com/Golden0Voyager/auto-hub)（上方 MCP 节）是开关板——注册表、共享 LLM 客户端、MCP 聚合——但不做单体仓库。MCP 原生成员（`auto-f1`、`auto-nutrition`）列在上方 MCP 节；其余分三层：
-
-#### 🧰 办公效率小应用（自研）
-
-面向日常文档与演示工作的小而完整工具：
-
-- [**auto-pdf**](https://github.com/Golden0Voyager/auto-pdf)——Markdown → PDF 引擎：目录监控自动转换 + 局域网上传服务。
-- [**auto-html**](https://github.com/Golden0Voyager/auto-html)——Markdown → 精美 HTML，集成 SenseNova 一键生图。
-- [**auto-lingo**](https://github.com/Golden0Voyager/auto-lingo)——多语言文档翻译 Web 服务（OCR、语音转文字、翻译记忆库、用户系统）。
-- [**auto-audiobook**](https://github.com/Golden0Voyager/auto-audiobook)——EPUB/MOBI/PDF → 结构化 MP3 有声书。
-- [**auto-cue / Textream**](https://github.com/Golden0Voyager/auto-cue)——面向主播与演讲者的 macOS 提词器（Swift），灵动岛悬浮跟读。
-- **运维自动化**——[`auto-form`](https://github.com/Golden0Voyager/auto-form)（Playwright 表单自动化框架）、[`auto-scrape`](https://github.com/Golden0Voyager/auto-scrape)（基于 Scrapling 的模块化爬虫管道框架），以及每日签到脚本集（`auto_checkin`：B站、Trae、豆包、ima、WorkBuddy 签到）。
-
-#### 📡 资讯、数据与策展管线
-
-- [**auto-curation**](https://github.com/Golden0Voyager/auto-curation)——AI 全球展览数据管线：把策展做成数据工程。
-- [**auto-horizon**](https://github.com/Golden0Voyager/auto-horizon)——个人 AI 新闻雷达（基于上游 Horizon 定制）：每日中英双语简报，含 MCP 入口。
-- [**auto-github**](https://github.com/Golden0Voyager/auto-github)——GitHub 趋势与大厂动态策展智能体，GitHub Actions 每日运行。
-- [**x-digest**](https://github.com/Golden0Voyager/x-digest)——同族管线：200+ 科技 KOL → 5 分钟简报，API 成本 $0。
-
-#### 🎨 媒体生成与创意实验
-
-- [**autoclip**（维护 fork）](https://github.com/Golden0Voyager/autoclip)——播客/直播的本地优先 AI 切片（源自 `zhouxiaoka/autoclip` fork，自带 MCP 服务器入口）：智能画幅重构、字幕、封面、发布文案。
-- [**auto-motion**](https://github.com/Golden0Voyager/auto-motion)——Agnes AI 图像与视频生成实验脚手架。
-- [**auto-fractal**](https://github.com/Golden0Voyager/auto-fractal)——《溯源与异化》生成艺术：Clifford 吸引子管线从数学到展品。
-- [**auto-animation**](https://github.com/Golden0Voyager/auto-animation)——18 个 CSS/JS 交互网页动画体验。
-- **本地引擎**——`auto_watermark`（光学反分解 + 神经修复的去水印引擎）与 `auto_cad`（程序化 CAD 任务夹：台灯、HDD、iPhone 4，逐个闭环验证）。
-
-### 📚 阅读、知识与个人闭环
-
-- [**smoothie-reader**](https://github.com/Golden0Voyager/smoothie-reader)——EPUB/PDF 阅读器：即时翻译、Edge-TTS、AI 对话藏在无感高亮交互之后。
+- [**smoothie-reader**](https://github.com/Golden0Voyager/smoothie-reader)——基于 Karpathy 开源 `reader3` 大幅扩展的 AI 辅助 EPUB/PDF 阅读器：Edge-TTS、翻译、AI 对话藏在无感划词交互之后；自研扩展约 7,400 行。
+- [**auto-audiobook**](https://github.com/Golden0Voyager/auto-audiobook)——EPUB/MOBI/PDF → 结构化 MP3 有声书；252 个测试 / 94% 覆盖率。
+- [**auto-html**](https://github.com/Golden0Voyager/auto-html)——Markdown → 精美 HTML，一键 AI 配图；76 个测试 / 91% 覆盖率。
+- [**auto-horizon**](https://github.com/Golden0Voyager/auto-horizon)——个人 AI 新闻雷达（基于上游 Horizon 定制）：每日中英双语简报。
+- [**auto-motion**](https://github.com/Golden0Voyager/auto-motion)——AI 图像与视频生成实验脚手架。
 - [**knowledge-base**](https://github.com/Golden0Voyager/knowledge-base)——PDF 丢进去，Obsidian 双向知识图谱 + `bge-m3`/Chroma 索引长出来。
 - [**caixin-downloader**](https://github.com/Golden0Voyager/caixin-downloader)——把订阅的《财新周刊》做成保留原版式的离线 EPUB。
-- [**auto-training**](https://github.com/Golden0Voyager/auto-training)——马拉松教练（能力评估 → 周期化课表 → 逐课选鞋 → 磨损推演），由上方的佳明与营养 MCP 遥测数据喂养，是我自己的量化记录闭环。
+
+### 🌉 开源贡献——`can1357/oh-my-pi`
+
+4 个 PR 已合入上游（编码 Agent 工具）：
+
+- [#22140](https://github.com/can1357/oh-my-pi/pull/22140)——`feat(images)`：图片生成/编辑传输层支持模型级 `compat.extraBody`（如按模型关闭供应商水印），并锁定编辑引用优先的合并顺序。
+- [#22533](https://github.com/can1357/oh-my-pi/pull/22533)——模型黑名单 / 禁用模型配置（`disabledModels`）。
+- [#22940](https://github.com/can1357/oh-my-pi/pull/22940)——Xiaomi TTS 接入。
+- [#23234](https://github.com/can1357/oh-my-pi/pull/23234)——Xiaomi ASR 接入。
 
 ### 🧑‍💻 智能体 Harness，成文沉淀
 
@@ -232,10 +214,11 @@
 
 ## 📬 联系与合作
 
-* 💬 **GitHub**：[@Golden0Voyager](https://github.com/Golden0Voyager)——欢迎 PR；量化系统与 `auto_*` 实验室最活跃
+* 💬 **GitHub**：[@Golden0Voyager](https://github.com/Golden0Voyager)——欢迎 PR；也欢迎交流创意技术、互动体验与 AI 工具合作
 * 🐦 **X / Twitter**：[@yhn0535](https://x.com/yhn0535)
 * 🗺️ **常驻**：上海（中国）——接受远程、混合或驻场合作
 * 📄 **完整简历**：[English](https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME.md) · [中文版](https://github.com/Golden0Voyager/Golden0Voyager/blob/main/RESUME_ZH.md)
+* 🌲 **在线作品**：[Forest Breath 林间静听——实时音画冥想](https://golden0voyager.github.io/forest-breath/)
 
 ---
 <div align="center">
